@@ -1,0 +1,13 @@
+# Ignore virtual environments
+venv/
+Backend/venv/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore uploads
+uploads/
+
+# Ignore environment files
+.env

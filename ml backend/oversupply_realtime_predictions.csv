@@ -1,0 +1,313 @@
+timestamp,district,crop,data_source,oversupply_risk_level,oversupply_risk_label,Crop,Predicted_Production_tons,Predicted_Demand_tons,Supply_Demand_Gap_tons,Supply_Demand_Gap_percent,Production_to_Demand_Ratio,Production_Growth_percent,Demand_Growth_percent,Avg_Mandi_Price_Current,Price_Change_percent,Mandi_Arrival_Growth_percent,Buffer_Stock_Level_tons
+2026-02-28 00:15:24,Barmer,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,206936.19,158832.83,48103.35,30.29,1.3029,1.94,2.08,3785.62,5.48,8.27,5327.01
+2026-02-28 00:15:24,Barmer,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,150654.57,117331.92,33322.65,28.4,1.284,2.43,0.58,1620.67,5.75,9.54,27107.73
+2026-02-28 00:15:24,Barmer,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,109537.75,112376.92,-2839.17,-2.53,0.9747,3.22,2.32,3833.46,0.89,-4.82,8413.25
+2026-02-28 00:15:24,Barmer,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,301116.99,271576.33,29540.66,10.88,1.1088,3.32,0.29,4004.75,2.14,8.84,36556.93
+2026-02-28 00:15:24,Barmer,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,86711.87,83447.27,3264.6,3.91,1.0391,2.93,2.31,3146.24,1.36,-6.36,8132.95
+2026-02-28 00:15:24,Barmer,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,73382.89,69245.35,4137.54,5.98,1.0598,1.12,0.94,2869.05,5.64,-4.34,7816.97
+2026-02-28 00:15:24,Barmer,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,58355.69,57205.25,1150.44,2.01,1.0201,0.23,1.72,2551.8,1.18,8.72,6385.24
+2026-02-28 00:15:24,Barmer,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,82828.64,77343.61,5485.04,7.09,1.0709,0.83,1.02,2814.5,0.05,-3.66,8239.69
+2026-02-28 00:15:24,Jodhpur,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,207092.67,158892.45,48200.22,30.34,1.3034,5.01,0.7,3647.48,1.63,2.73,5649.53
+2026-02-28 00:15:24,Jodhpur,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,156634.36,119627.38,37006.98,30.94,1.3094,4.23,1.01,1559.48,1.75,1.9,29061.87
+2026-02-28 00:15:24,Jodhpur,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,106087.23,110569.5,-4482.27,-4.05,0.9595,1.09,2.22,3876.53,2.03,-0.53,8337.21
+2026-02-28 00:15:24,Jodhpur,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,285488.96,264384.19,21104.76,7.98,1.0798,4.33,1.96,4141.75,5.64,-6.66,38076.24
+2026-02-28 00:15:24,Jodhpur,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,89374.13,84704.45,4669.68,5.51,1.0551,2.5,0.93,3141.9,1.22,-9.2,8899.22
+2026-02-28 00:15:24,Jodhpur,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,78058.83,71427.45,6631.38,9.28,1.0928,0.35,2.88,2753.15,1.37,9.38,7718.25
+2026-02-28 00:15:24,Jodhpur,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,58202.53,57131.22,1071.31,1.88,1.0188,3.12,1.81,2670.69,5.9,5.85,6288.49
+2026-02-28 00:15:24,Jodhpur,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,76841.83,74499.87,2341.96,3.14,1.0314,3.75,1.11,2961.34,5.27,-7.37,8340.27
+2026-02-28 00:15:24,Bikaner,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,204139.68,157767.5,46372.18,29.39,1.2939,1.01,1.26,3779.23,5.3,-6.4,5047.43
+2026-02-28 00:15:24,Bikaner,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,153495.37,118422.42,35072.95,29.62,1.2962,4.12,2.21,1581.85,3.21,7.54,30160.41
+2026-02-28 00:15:24,Bikaner,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,100928.29,107867.2,-6938.91,-6.43,0.9357,2.3,1.29,3880.05,2.12,9.11,8083.31
+2026-02-28 00:15:24,Bikaner,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,276703.3,260340.96,16362.33,6.28,1.0628,1.65,3.05,4142.89,5.67,4.79,39102.26
+2026-02-28 00:15:24,Bikaner,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,90080.39,85037.96,5042.43,5.93,1.0593,1.9,1.59,3122.12,0.58,-8.31,9353.22
+2026-02-28 00:15:24,Bikaner,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,78615.5,71687.23,6928.26,9.66,1.0966,3.56,1.32,2794.06,2.87,-9.79,7520.44
+2026-02-28 00:15:24,Bikaner,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,58970.14,57502.24,1467.91,2.55,1.0255,4.39,0.42,2528.66,0.26,-9.49,6167.64
+2026-02-28 00:15:24,Bikaner,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,77506.13,74815.41,2690.72,3.6,1.036,4.82,2.68,2984.95,6.11,-9.45,7397.87
+2026-02-28 00:15:24,Nagaur,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,216606.59,162516.8,54089.79,33.28,1.3328,4.03,0.47,3809.73,6.15,-2.75,5236.63
+2026-02-28 00:15:24,Nagaur,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,161855.9,121631.78,40224.12,33.07,1.3307,3.49,0.97,1602.9,4.59,-8.33,25024.34
+2026-02-28 00:15:24,Nagaur,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,104199.59,109580.74,-5381.15,-4.91,0.9509,0.19,0.4,3958.81,4.19,-8.69,9184.05
+2026-02-28 00:15:24,Nagaur,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,287920.08,265503.01,22417.07,8.44,1.0844,0.73,0.78,3939.87,0.49,-8.56,36799.48
+2026-02-28 00:15:24,Nagaur,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,92498.63,86179.91,6318.72,7.33,1.0733,0.13,1.68,3213.04,3.51,3.7,8144.92
+2026-02-28 00:15:24,Nagaur,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,78730.82,71741.05,6989.77,9.74,1.0974,2.59,0.3,2739.08,0.85,-7.57,7373.22
+2026-02-28 00:15:24,Nagaur,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,57677.66,56877.54,800.12,1.41,1.0141,2.53,1.82,2553.72,1.26,-3.37,5479.05
+2026-02-28 00:15:24,Nagaur,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,79030.74,75539.6,3491.14,4.62,1.0462,1.13,2.32,2917.91,3.73,5.98,8576.01
+2026-02-28 00:15:24,Jaisalmer,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,218202.13,163124.62,55077.51,33.76,1.3376,2.18,1.41,3801.77,5.93,-5.76,5232.06
+2026-02-28 00:15:24,Jaisalmer,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,152389.64,117997.96,34391.68,29.15,1.2915,2.36,1.5,1540.12,0.49,-1.42,26335.93
+2026-02-28 00:15:24,Jaisalmer,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,101106.1,107960.34,-6854.24,-6.35,0.9365,2.99,2.43,3923.81,3.27,5.39,7951.67
+2026-02-28 00:15:24,Jaisalmer,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,297207.63,269777.21,27430.41,10.17,1.1017,4.88,2.45,3977.89,1.46,0.35,34882.03
+2026-02-28 00:15:24,Jaisalmer,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,92033.79,85960.4,6073.39,7.07,1.0707,4.98,2.93,3253.02,4.8,-2.99,9040.73
+2026-02-28 00:15:24,Jaisalmer,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,73710.69,69398.32,4312.37,6.21,1.0621,1.34,1.12,2865.79,5.52,-1.46,8096.86
+2026-02-28 00:15:24,Jaisalmer,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,60452.6,58218.75,2233.84,3.84,1.0384,1.66,3.08,2531.99,0.4,-2.19,6508.82
+2026-02-28 00:15:24,Jaisalmer,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,81757.91,76835.01,4922.9,6.41,1.0641,0.66,1.78,2983.1,6.05,7.23,7566.44
+2026-02-28 00:15:24,Warangal,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,207459.24,159032.09,48427.15,30.45,1.3045,0.1,1.85,3778.98,5.29,8.68,4921.34
+2026-02-28 00:15:24,Warangal,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,152500.45,118040.49,34459.95,29.19,1.2919,0.55,0.29,1569.63,2.42,-5.37,27466.1
+2026-02-28 00:15:24,Warangal,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,109520.71,112367.99,-2847.28,-2.53,0.9747,2.73,0.85,3963.12,4.31,2.04,8161.22
+2026-02-28 00:15:24,Warangal,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,294594.53,268574.64,26019.88,9.69,1.0969,4.66,2.62,4032.77,2.86,5.2,38390.53
+2026-02-28 00:15:24,Warangal,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,91184.18,85559.19,5624.98,6.57,1.0657,5.19,2.0,3118.62,0.47,-6.65,9026.63
+2026-02-28 00:15:24,Warangal,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,72719.66,68935.84,3783.82,5.49,1.0549,2.22,1.31,2829.94,4.2,5.35,7398.55
+2026-02-28 00:15:24,Warangal,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,61396.4,58674.93,2721.47,4.64,1.0464,2.26,1.17,2562.14,1.59,-6.41,6588.4
+2026-02-28 00:15:24,Warangal,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,77422.99,74775.92,2647.07,3.54,1.0354,3.79,2.69,2975.0,5.76,4.0,7576.06
+2026-02-28 00:15:24,Karimnagar,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,211086.5,160413.91,50672.6,31.59,1.3159,4.42,1.55,3640.91,1.45,-0.4,4945.39
+2026-02-28 00:15:24,Karimnagar,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,153872.07,118567.02,35305.05,29.78,1.2978,4.99,1.99,1571.24,2.52,6.9,27462.08
+2026-02-28 00:15:24,Karimnagar,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,103613.12,109273.54,-5660.42,-5.18,0.9482,0.24,1.3,3825.54,0.69,8.66,8583.07
+2026-02-28 00:15:24,Karimnagar,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,301827.36,271903.25,29924.11,11.01,1.1101,4.7,2.64,4079.58,4.05,-5.58,34984.79
+2026-02-28 00:15:24,Karimnagar,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,87141.99,83650.38,3491.61,4.17,1.0417,1.4,2.54,3139.62,1.15,4.22,8874.86
+2026-02-28 00:15:24,Karimnagar,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,77474.55,71154.79,6319.76,8.88,1.0888,1.91,0.1,2826.35,4.06,-6.45,7751.78
+2026-02-28 00:15:24,Karimnagar,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,61417.44,58685.1,2732.34,4.66,1.0466,1.25,2.45,2643.69,4.83,-0.05,5468.85
+2026-02-28 00:15:24,Karimnagar,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,82694.44,77279.86,5414.58,7.01,1.0701,4.51,1.25,2829.65,0.59,-3.93,7833.45
+2026-02-28 00:15:24,Nizamabad,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,211439.65,160548.44,50891.21,31.7,1.317,4.65,1.27,3715.43,3.52,1.79,5301.48
+2026-02-28 00:15:24,Nizamabad,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,148318.59,116435.2,31883.39,27.38,1.2738,0.65,1.43,1595.46,4.1,8.99,25337.53
+2026-02-28 00:15:24,Nizamabad,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,108175.5,111663.36,-3487.86,-3.12,0.9688,0.86,1.57,3880.93,2.14,9.93,9446.57
+2026-02-28 00:15:24,Nizamabad,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,302175.81,272063.61,30112.2,11.07,1.1107,0.92,1.34,3963.53,1.09,9.99,40142.53
+2026-02-28 00:15:24,Nizamabad,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,90604.24,85285.34,5318.91,6.24,1.0624,4.29,0.25,3170.6,2.15,-9.71,9707.89
+2026-02-28 00:15:24,Nizamabad,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,73762.01,69422.27,4339.74,6.25,1.0625,0.34,2.65,2777.73,2.27,-6.85,7352.81
+2026-02-28 00:15:24,Nizamabad,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Barnyard Millet,62960.07,59430.7,3529.37,5.94,1.0594,4.35,0.11,2675.34,6.08,-6.71,6251.5
+2026-02-28 00:15:24,Nizamabad,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,80997.37,76473.75,4523.62,5.92,1.0592,0.2,1.27,2843.56,1.09,4.44,7630.31
+2026-02-28 00:15:24,Adilabad,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,211726.85,160657.85,51069.0,31.79,1.3179,2.94,2.98,3629.75,1.14,3.27,5262.18
+2026-02-28 00:15:24,Adilabad,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,148409.71,116470.18,31939.53,27.42,1.2742,4.64,1.31,1596.91,4.2,-2.68,27858.22
+2026-02-28 00:15:24,Adilabad,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,101805.63,108326.76,-6521.13,-6.02,0.9398,2.29,2.16,3982.66,4.82,-8.52,8006.75
+2026-02-28 00:15:24,Adilabad,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,291289.79,267053.78,24236.01,9.08,1.0908,0.4,1.26,3964.32,1.11,4.46,40034.16
+2026-02-28 00:15:24,Adilabad,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,87583.32,83858.79,3724.53,4.44,1.0444,0.34,2.64,3248.57,4.66,0.92,8699.91
+2026-02-28 00:15:24,Adilabad,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,72819.34,68982.36,3836.98,5.56,1.0556,2.08,2.47,2721.39,0.2,-0.87,7423.93
+2026-02-28 00:15:24,Adilabad,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,58168.18,57114.62,1053.56,1.84,1.0184,2.38,0.63,2573.27,2.03,-5.59,5622.11
+2026-02-28 00:15:24,Adilabad,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,81588.78,76754.67,4834.11,6.3,1.063,2.05,0.07,2916.06,3.66,-8.06,7781.43
+2026-02-28 00:15:24,Guntur,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,219317.65,163549.58,55768.07,34.1,1.341,2.01,0.46,3595.22,0.17,-2.39,5399.65
+2026-02-28 00:15:24,Guntur,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,155998.41,119383.26,36615.15,30.67,1.3067,0.63,1.04,1532.98,0.02,-3.84,26501.25
+2026-02-28 00:15:24,Guntur,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,103417.85,109171.25,-5753.41,-5.27,0.9473,2.18,1.26,3952.41,4.02,-9.19,9078.36
+2026-02-28 00:15:24,Guntur,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,281819.69,262695.57,19124.12,7.28,1.0728,3.83,0.32,4046.81,3.22,5.75,36621.0
+2026-02-28 00:15:24,Guntur,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,94076.15,86924.85,7151.3,8.23,1.0823,3.27,0.98,3170.46,2.14,0.83,8461.97
+2026-02-28 00:15:24,Guntur,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,72885.11,69013.05,3872.06,5.61,1.0561,4.99,0.58,2814.04,3.61,-7.32,7950.88
+2026-02-28 00:15:24,Guntur,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,58746.11,57393.96,1352.16,2.36,1.0236,1.44,1.62,2677.47,6.16,-4.18,5738.67
+2026-02-28 00:15:24,Guntur,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,76026.37,74112.53,1913.85,2.58,1.0258,2.07,1.38,2814.58,0.06,8.64,7866.53
+2026-02-28 00:15:24,Kurnool,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,214134.63,161575.1,52559.53,32.53,1.3253,2.81,2.35,3632.69,1.22,0.25,5453.79
+2026-02-28 00:15:24,Kurnool,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,157371.86,119910.49,37461.37,31.24,1.3124,5.17,2.3,1594.67,4.05,3.81,30084.04
+2026-02-28 00:15:24,Kurnool,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,105949.31,110497.26,-4547.95,-4.12,0.9588,4.58,0.15,3854.62,1.45,-4.43,9075.98
+2026-02-28 00:15:24,Kurnool,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,293955.87,268280.73,25675.14,9.57,1.0957,5.2,1.65,4085.93,4.21,1.99,34865.5
+2026-02-28 00:15:24,Kurnool,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,90922.14,85435.46,5486.69,6.42,1.0642,1.39,2.04,3195.89,2.96,-6.79,8688.26
+2026-02-28 00:15:24,Kurnool,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,76124.42,70524.73,5599.69,7.94,1.0794,2.62,0.16,2718.35,0.09,-1.74,6965.9
+2026-02-28 00:15:24,Kurnool,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,60659.59,58318.8,2340.79,4.01,1.0401,4.37,2.03,2555.97,1.35,-3.1,5654.98
+2026-02-28 00:15:24,Kurnool,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,80700.26,76332.62,4367.64,5.72,1.0572,1.49,0.67,2865.32,1.86,9.71,8648.78
+2026-02-28 00:15:24,Anantapur,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,212251.64,160857.77,51393.88,31.95,1.3195,2.27,0.31,3721.83,3.7,-7.75,5516.36
+2026-02-28 00:15:24,Anantapur,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,159028.18,120546.3,38481.88,31.92,1.3192,0.38,2.01,1545.02,0.81,2.88,26292.41
+2026-02-28 00:15:24,Anantapur,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,106658.28,110868.62,-4210.34,-3.8,0.962,2.35,0.15,3829.13,0.78,-1.2,9408.39
+2026-02-28 00:15:24,Anantapur,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,280308.08,261999.91,18308.17,6.99,1.0699,4.16,2.21,3956.41,0.91,-8.94,38684.16
+2026-02-28 00:15:24,Anantapur,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,89551.72,84788.31,4763.41,5.62,1.0562,1.39,0.17,3129.62,0.83,-6.33,8791.01
+2026-02-28 00:15:24,Anantapur,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,76338.23,70624.51,5713.72,8.09,1.0809,3.22,0.08,2803.03,3.2,1.54,7102.07
+2026-02-28 00:15:24,Anantapur,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,61441.67,58696.8,2744.86,4.68,1.0468,4.04,0.24,2606.65,3.36,4.07,6229.23
+2026-02-28 00:15:24,Anantapur,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,77920.52,75012.25,2908.27,3.88,1.0388,1.29,2.69,2823.99,0.39,4.03,8423.86
+2026-02-28 00:15:24,Kadapa,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,211581.64,160602.53,50979.11,31.74,1.3174,2.67,0.32,3623.44,0.96,0.21,5300.38
+2026-02-28 00:15:24,Kadapa,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,161359.36,121441.17,39918.18,32.87,1.3287,4.59,1.9,1597.3,4.22,-8.5,25522.08
+2026-02-28 00:15:24,Kadapa,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,104688.97,109837.08,-5148.11,-4.69,0.9531,1.33,2.66,3982.04,4.8,-2.93,8814.18
+2026-02-28 00:15:24,Kadapa,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,275721.14,259888.97,15832.17,6.09,1.0609,0.57,0.88,4037.26,2.97,-8.0,40427.0
+2026-02-28 00:15:24,Kadapa,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,91952.81,85922.16,6030.65,7.02,1.0702,4.22,2.13,3241.53,4.43,-2.18,9174.42
+2026-02-28 00:15:24,Kadapa,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,74662.16,69842.34,4819.82,6.9,1.069,2.55,2.99,2721.95,0.22,-3.75,7360.47
+2026-02-28 00:15:24,Kadapa,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,58918.4,57477.23,1441.17,2.51,1.0251,3.33,2.59,2635.84,4.51,9.62,5651.57
+2026-02-28 00:15:24,Kadapa,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,76037.53,74117.83,1919.7,2.59,1.0259,4.04,1.54,2966.92,5.47,-2.83,8618.59
+2026-02-28 00:15:24,Prakasam,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,207638.6,159100.42,48538.18,30.51,1.3051,1.69,2.59,3765.18,4.91,-1.88,4961.96
+2026-02-28 00:15:24,Prakasam,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,149852.64,117024.08,32828.56,28.05,1.2805,2.27,1.3,1613.43,5.27,2.97,29616.28
+2026-02-28 00:15:24,Prakasam,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,109847.36,112539.09,-2691.73,-2.39,0.9761,1.94,3.07,3952.8,4.04,-7.53,8326.26
+2026-02-28 00:15:24,Prakasam,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,282211.56,262875.91,19335.65,7.36,1.0736,1.37,1.63,4148.4,5.81,-5.17,38039.14
+2026-02-28 00:15:24,Prakasam,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,93337.14,86575.87,6761.27,7.81,1.0781,0.78,2.48,3253.64,4.82,-1.88,9177.65
+2026-02-28 00:15:24,Prakasam,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,78026.74,71412.48,6614.26,9.26,1.0926,3.61,0.24,2842.16,4.65,-7.51,8010.35
+2026-02-28 00:15:24,Prakasam,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,58553.78,57300.99,1252.79,2.19,1.0219,0.65,2.5,2638.84,4.63,4.03,5967.68
+2026-02-28 00:15:24,Prakasam,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,79489.85,75757.68,3732.17,4.93,1.0493,4.5,1.77,2817.12,0.15,-0.33,7721.64
+2026-02-28 00:15:24,Dharwad,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,207300.53,158971.63,48328.9,30.4,1.304,5.19,3.08,3750.67,4.5,-8.12,5517.51
+2026-02-28 00:15:24,Dharwad,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,149917.25,117048.88,32868.37,28.08,1.2808,2.41,1.84,1534.55,0.13,-0.78,26428.72
+2026-02-28 00:15:24,Dharwad,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,107425.73,111270.62,-3844.89,-3.46,0.9654,0.27,3.06,3830.55,0.82,-2.4,9011.57
+2026-02-28 00:15:24,Dharwad,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,290133.14,266521.48,23611.66,8.86,1.0886,0.9,0.33,3969.2,1.24,1.12,34636.34
+2026-02-28 00:15:24,Dharwad,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,85674.54,82957.42,2717.12,3.28,1.0328,3.16,2.37,3133.57,0.95,-7.76,9772.28
+2026-02-28 00:15:24,Dharwad,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,77438.05,71137.76,6300.29,8.86,1.0886,3.33,2.33,2739.96,0.88,-7.86,6883.73
+2026-02-28 00:15:24,Dharwad,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,61478.52,58714.62,2763.9,4.71,1.0471,2.92,0.21,2631.31,4.33,-7.62,5700.92
+2026-02-28 00:15:24,Dharwad,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,83565.76,77693.74,5872.02,7.56,1.0756,3.31,1.13,2879.37,2.36,6.95,7885.36
+2026-02-28 00:15:24,Kalaburagi,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,209261.24,159718.57,49542.67,31.02,1.3102,3.52,1.56,3724.67,3.78,9.55,5067.16
+2026-02-28 00:15:24,Kalaburagi,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,153674.59,118491.21,35183.37,29.69,1.2969,1.0,2.12,1618.33,5.59,3.61,27504.18
+2026-02-28 00:15:24,Kalaburagi,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,105684.32,110358.45,-4674.14,-4.24,0.9576,0.86,1.26,3996.31,5.18,0.94,8844.3
+2026-02-28 00:15:24,Kalaburagi,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,287770.07,265433.98,22336.1,8.41,1.0841,3.85,0.39,3976.52,1.42,2.11,35822.26
+2026-02-28 00:15:24,Kalaburagi,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,88033.82,84071.53,3962.29,4.71,1.0471,3.34,0.64,3255.76,4.89,-3.62,8734.73
+2026-02-28 00:15:24,Kalaburagi,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Kodo Millet,71621.6,68423.41,3198.19,4.67,1.0467,1.85,1.55,2767.3,1.89,4.37,8056.06
+2026-02-28 00:15:24,Kalaburagi,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,61946.54,58940.83,3005.71,5.1,1.051,2.64,2.93,2641.16,4.72,8.79,5551.69
+2026-02-28 00:15:24,Kalaburagi,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,82178.13,77034.61,5143.52,6.68,1.0668,2.16,2.35,2912.48,3.54,7.11,7585.5
+2026-02-28 00:15:24,Raichur,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,202632.47,157193.32,45439.15,28.91,1.2891,0.44,2.0,3624.52,0.99,-8.26,5469.97
+2026-02-28 00:15:24,Raichur,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,151001.02,117464.91,33536.11,28.55,1.2855,5.13,0.47,1570.46,2.47,-5.54,27651.54
+2026-02-28 00:15:24,Raichur,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,106313.92,110688.24,-4374.32,-3.95,0.9605,5.04,0.98,3858.48,1.55,4.33,8550.56
+2026-02-28 00:15:24,Raichur,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,299141.17,270667.04,28474.13,10.52,1.1052,0.02,1.89,3956.14,0.9,6.43,38939.95
+2026-02-28 00:15:24,Raichur,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,88185.35,84143.08,4042.27,4.8,1.048,1.1,2.09,3185.45,2.62,3.46,9417.04
+2026-02-28 00:15:24,Raichur,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,75211.89,70098.88,5113.01,7.29,1.0729,1.66,1.38,2762.5,1.71,-5.84,7825.33
+2026-02-28 00:15:24,Raichur,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,60294.89,58142.53,2152.36,3.7,1.037,2.75,0.53,2575.83,2.13,-7.55,5796.37
+2026-02-28 00:15:24,Raichur,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,82853.78,77355.55,5498.24,7.11,1.0711,4.77,2.15,2971.66,5.64,-6.48,8379.61
+2026-02-28 00:15:24,Bidar,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,220359.66,163946.54,56413.12,34.41,1.3441,5.0,1.77,3728.04,3.87,6.33,5222.96
+2026-02-28 00:15:24,Bidar,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,154861.81,118946.95,35914.86,30.19,1.3019,3.95,1.86,1619.4,5.66,-0.55,29286.51
+2026-02-28 00:15:24,Bidar,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,110121.88,112682.89,-2561.01,-2.27,0.9773,0.78,0.86,3921.25,3.2,1.23,8198.79
+2026-02-28 00:15:24,Bidar,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,284327.78,263849.81,20477.97,7.76,1.0776,0.99,1.87,3963.66,1.09,-4.15,37657.79
+2026-02-28 00:15:24,Bidar,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,89571.17,84797.5,4773.68,5.63,1.0563,3.19,0.12,3115.49,0.37,-7.82,9194.8
+2026-02-28 00:15:24,Bidar,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,75033.99,70015.86,5018.13,7.17,1.0717,0.41,2.15,2809.27,3.43,0.39,7648.87
+2026-02-28 00:15:24,Bidar,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,58372.72,57213.48,1159.24,2.03,1.0203,0.59,2.0,2623.09,4.01,-1.36,6024.21
+2026-02-28 00:15:24,Bidar,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,77335.62,74734.42,2601.2,3.48,1.0348,2.67,2.68,2915.95,3.66,-3.74,8464.65
+2026-02-28 00:15:24,Vijayapura,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,208029.85,159249.47,48780.38,30.63,1.3063,3.72,1.8,3780.48,5.34,4.37,4833.14
+2026-02-28 00:15:24,Vijayapura,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,151747.51,117751.46,33996.04,28.87,1.2887,1.0,2.25,1601.99,4.53,-5.4,29533.58
+2026-02-28 00:15:24,Vijayapura,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,105035.09,110018.38,-4983.29,-4.53,0.9547,2.2,2.3,3949.05,3.94,3.14,8158.47
+2026-02-28 00:15:24,Vijayapura,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,294740.81,268641.97,26098.85,9.72,1.0972,2.21,1.52,4134.2,5.44,9.69,39886.14
+2026-02-28 00:15:24,Vijayapura,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,93781.02,86785.48,6995.54,8.06,1.0806,1.16,0.84,3284.08,5.8,6.88,9147.68
+2026-02-28 00:15:24,Vijayapura,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,76916.2,70894.23,6021.97,8.49,1.0849,4.99,2.99,2770.77,2.02,-9.78,7070.48
+2026-02-28 00:15:24,Vijayapura,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,61389.68,58671.68,2718.0,4.63,1.0463,2.86,1.57,2646.37,4.93,-5.24,6290.77
+2026-02-28 00:15:24,Vijayapura,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,81562.64,76742.25,4820.38,6.28,1.0628,3.61,2.89,2823.71,0.38,6.54,8128.16
+2026-02-28 00:15:24,Nashik,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,218219.53,163131.25,55088.28,33.77,1.3377,4.86,2.72,3800.27,5.89,6.63,4729.4
+2026-02-28 00:15:24,Nashik,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,162670.99,121944.67,40726.32,33.4,1.334,0.67,1.18,1587.4,3.58,-8.74,29033.4
+2026-02-28 00:15:24,Nashik,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,109002.53,112096.56,-3094.03,-2.76,0.9724,4.71,1.25,3995.82,5.17,-8.87,8455.45
+2026-02-28 00:15:24,Nashik,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,275109.59,259607.53,15502.06,5.97,1.0597,1.92,1.69,4088.01,4.27,-5.12,35075.37
+2026-02-28 00:15:24,Nashik,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,89711.71,84863.86,4847.85,5.71,1.0571,2.43,1.89,3143.87,1.28,1.94,8236.07
+2026-02-28 00:15:24,Nashik,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Kodo Millet,72007.47,68603.49,3403.98,4.96,1.0496,2.45,0.08,2852.45,5.02,9.6,8019.99
+2026-02-28 00:15:24,Nashik,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,57375.59,56731.53,644.05,1.14,1.0114,1.55,1.04,2566.16,1.75,0.92,6186.52
+2026-02-28 00:15:24,Nashik,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,82950.18,77401.34,5548.84,7.17,1.0717,3.39,1.09,2827.02,0.5,0.83,7344.92
+2026-02-28 00:15:24,Pune,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,216547.66,162494.35,54053.31,33.26,1.3326,2.53,0.93,3705.24,3.24,6.79,5461.61
+2026-02-28 00:15:24,Pune,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,153417.43,118392.5,35024.94,29.58,1.2958,4.43,0.87,1575.78,2.82,8.96,28793.23
+2026-02-28 00:15:24,Pune,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,107795.57,111464.34,-3668.78,-3.29,0.9671,1.86,0.22,3976.03,4.65,-9.72,8751.66
+2026-02-28 00:15:24,Pune,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,294198.19,268392.25,25805.95,9.62,1.0962,2.07,2.84,4147.39,5.78,4.22,34564.41
+2026-02-28 00:15:24,Pune,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,88479.08,84281.79,4197.29,4.98,1.0498,0.02,1.83,3277.08,5.58,-3.33,9515.19
+2026-02-28 00:15:24,Pune,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,72985.41,69059.86,3925.55,5.68,1.0568,3.24,1.69,2777.84,2.28,-3.17,7122.39
+2026-02-28 00:15:24,Pune,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,61008.81,58487.59,2521.22,4.31,1.0431,2.45,0.72,2619.76,3.88,1.31,5676.32
+2026-02-28 00:15:24,Pune,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,83831.91,77820.16,6011.75,7.73,1.0773,3.65,0.74,2946.52,4.75,0.63,8666.0
+2026-02-28 00:15:24,Ahmednagar,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,214282.92,161631.59,52651.33,32.57,1.3257,2.63,2.16,3806.45,6.06,-4.91,4867.71
+2026-02-28 00:15:24,Ahmednagar,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,152985.09,118226.54,34758.56,29.4,1.294,3.8,1.23,1546.82,0.93,5.62,26742.88
+2026-02-28 00:15:24,Ahmednagar,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,99856.52,107305.8,-7449.28,-6.94,0.9306,3.05,0.79,3818.6,0.5,-4.7,9112.11
+2026-02-28 00:15:24,Ahmednagar,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,296842.05,269608.97,27233.08,10.1,1.101,0.48,1.3,4135.83,5.49,0.53,39561.53
+2026-02-28 00:15:24,Ahmednagar,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,86142.56,83178.43,2964.13,3.56,1.0356,0.43,1.09,3251.66,4.76,-8.31,9621.51
+2026-02-28 00:15:24,Ahmednagar,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,76237.03,70577.28,5659.75,8.02,1.0802,2.64,0.88,2793.93,2.87,0.85,7171.85
+2026-02-28 00:15:24,Ahmednagar,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,57195.33,56644.41,550.92,0.97,1.0097,0.14,1.3,2539.69,0.7,-9.92,6019.12
+2026-02-28 00:15:24,Ahmednagar,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,77029.22,74588.88,2440.34,3.27,1.0327,3.18,0.29,2833.28,0.72,-3.52,8001.85
+2026-02-28 00:15:24,Aurangabad,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,204602.98,157943.99,46658.99,29.54,1.2954,0.69,1.69,3809.35,6.14,-8.98,5556.79
+2026-02-28 00:15:24,Aurangabad,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,158949.92,120516.26,38433.66,31.89,1.3189,4.81,0.77,1588.46,3.64,-3.22,29521.93
+2026-02-28 00:15:24,Aurangabad,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,101682.55,108262.29,-6579.74,-6.08,0.9392,4.66,0.76,4004.85,5.4,0.65,9007.53
+2026-02-28 00:15:24,Aurangabad,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,295043.19,268781.12,26262.07,9.77,1.0977,3.17,0.08,4033.92,2.89,6.04,39904.56
+2026-02-28 00:15:24,Aurangabad,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,92306.04,86088.96,6217.08,7.22,1.0722,3.49,2.65,3272.44,5.43,-1.1,8125.06
+2026-02-28 00:15:24,Aurangabad,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,74522.51,69777.17,4745.34,6.8,1.068,0.07,0.21,2824.96,4.01,-8.92,6879.83
+2026-02-28 00:15:24,Aurangabad,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,60696.95,58336.86,2360.09,4.05,1.0405,3.98,1.1,2659.71,5.46,4.47,6121.94
+2026-02-28 00:15:24,Aurangabad,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,76591.52,74380.97,2210.55,2.97,1.0297,4.56,2.06,2959.75,5.22,-7.16,7445.71
+2026-02-28 00:15:24,Solapur,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,202806.86,157259.76,45547.1,28.96,1.2896,4.9,1.93,3787.73,5.54,5.86,4822.83
+2026-02-28 00:15:24,Solapur,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,153943.88,118594.59,35349.3,29.81,1.2981,2.33,0.45,1588.23,3.63,0.85,27411.75
+2026-02-28 00:15:24,Solapur,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,107139.05,111120.45,-3981.41,-3.58,0.9642,3.42,0.61,3811.8,0.32,4.93,8397.5
+2026-02-28 00:15:24,Solapur,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,276550.48,260270.64,16279.84,6.25,1.0625,0.12,0.12,3995.9,1.92,9.12,38429.73
+2026-02-28 00:15:24,Solapur,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,91076.08,85508.15,5567.93,6.51,1.0651,0.69,2.79,3229.46,4.04,-1.34,8831.6
+2026-02-28 00:15:24,Solapur,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,76421.77,70663.49,5758.28,8.15,1.0815,3.48,3.06,2767.13,1.88,0.32,7447.99
+2026-02-28 00:15:24,Solapur,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,61513.48,58731.52,2781.97,4.74,1.0474,3.44,2.93,2618.3,3.82,-3.47,6262.58
+2026-02-28 00:15:24,Solapur,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,83582.39,77701.63,5880.75,7.57,1.0757,1.57,2.53,2965.33,5.42,-2.81,8659.65
+2026-02-28 00:15:24,Guna,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,217582.71,162888.65,54694.06,33.58,1.3358,3.98,0.42,3736.22,4.1,-2.24,4700.99
+2026-02-28 00:15:24,Guna,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,150919.69,117433.69,33486.0,28.51,1.2851,0.25,0.73,1565.62,2.15,1.04,30231.8
+2026-02-28 00:15:24,Guna,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,104494.11,109735.01,-5240.9,-4.78,0.9522,0.67,2.8,4028.98,6.04,2.53,8050.63
+2026-02-28 00:15:24,Guna,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,297945.14,270116.62,27828.52,10.3,1.103,1.92,1.91,4134.57,5.45,-1.4,37233.01
+2026-02-28 00:15:24,Guna,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,85754.21,82995.04,2759.16,3.32,1.0332,2.75,1.79,3227.74,3.99,8.99,8386.97
+2026-02-28 00:15:24,Guna,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,76649.63,70769.83,5879.8,8.31,1.0831,1.32,3.02,2764.31,1.78,-8.06,6904.29
+2026-02-28 00:15:24,Guna,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,59362.28,57691.77,1670.51,2.9,1.029,2.08,0.26,2556.96,1.39,-8.73,6201.66
+2026-02-28 00:15:24,Guna,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,79529.11,75776.33,3752.78,4.95,1.0495,0.59,1.92,2886.4,2.61,-2.77,7865.21
+2026-02-28 00:15:24,Raisen,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,208442.11,159406.52,49035.59,30.76,1.3076,3.02,1.28,3747.81,4.42,2.21,5238.68
+2026-02-28 00:15:24,Raisen,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,151239.89,117556.6,33683.29,28.65,1.2865,1.97,0.06,1542.35,0.64,5.27,28501.01
+2026-02-28 00:15:24,Raisen,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,102610.59,108748.4,-6137.82,-5.64,0.9436,3.93,0.31,3929.38,3.42,-9.63,8691.81
+2026-02-28 00:15:24,Raisen,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,286251.23,264735.0,21516.24,8.13,1.0813,0.44,0.24,3999.79,2.02,-4.52,34570.11
+2026-02-28 00:15:24,Raisen,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,89953.78,84978.17,4975.61,5.86,1.0586,4.0,2.49,3144.33,1.3,-4.05,9006.4
+2026-02-28 00:15:24,Raisen,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,75387.29,70180.73,5206.55,7.42,1.0742,4.7,2.85,2858.63,5.25,-3.77,7996.21
+2026-02-28 00:15:24,Raisen,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Barnyard Millet,61984.49,58959.17,3025.32,5.13,1.0513,3.18,1.52,2524.35,0.09,9.0,5418.6
+2026-02-28 00:15:24,Raisen,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,79628.51,75823.54,3804.97,5.02,1.0502,1.56,1.61,2836.22,0.83,-1.94,8410.11
+2026-02-28 00:15:24,Sehore,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,206426.58,158638.7,47787.88,30.12,1.3012,2.42,0.32,3640.73,1.44,8.38,5488.47
+2026-02-28 00:15:24,Sehore,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,158789.75,120454.78,38334.98,31.83,1.3183,2.6,2.15,1608.12,4.93,5.63,26347.28
+2026-02-28 00:15:24,Sehore,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,104098.2,109527.63,-5429.43,-4.96,0.9504,2.99,2.25,3847.33,1.26,3.41,8372.97
+2026-02-28 00:15:24,Sehore,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,293168.73,267918.48,25250.25,9.42,1.0942,1.21,1.38,3990.34,1.78,-8.11,34355.58
+2026-02-28 00:15:24,Sehore,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,94163.51,86966.1,7197.41,8.28,1.0828,4.05,3.08,3224.75,3.89,-1.74,8601.9
+2026-02-28 00:15:24,Sehore,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,74677.77,69849.63,4828.15,6.91,1.0691,1.09,0.58,2881.58,6.1,0.04,6890.81
+2026-02-28 00:15:24,Sehore,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,60270.62,58130.8,2139.82,3.68,1.0368,1.64,2.35,2635.07,4.48,2.99,6481.37
+2026-02-28 00:15:24,Sehore,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,82986.56,77418.61,5567.94,7.19,1.0719,3.38,1.24,2877.19,2.28,0.93,8378.97
+2026-02-28 00:15:24,Shivpuri,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,205907.92,158441.11,47466.81,29.96,1.2996,2.58,2.19,3628.89,1.11,2.83,4952.58
+2026-02-28 00:15:24,Shivpuri,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,156696.92,119651.4,37045.52,30.96,1.3096,0.98,1.47,1593.13,3.95,-0.57,28956.55
+2026-02-28 00:15:24,Shivpuri,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,104201.94,109581.97,-5380.03,-4.91,0.9509,0.72,3.09,3916.75,3.09,-1.92,8947.08
+2026-02-28 00:15:24,Shivpuri,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,289243.01,266111.83,23131.17,8.69,1.0869,4.42,1.84,4038.35,3.0,6.71,38958.9
+2026-02-28 00:15:24,Shivpuri,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,86974.28,83571.19,3403.09,4.07,1.0407,2.68,1.6,3267.92,5.28,-9.99,9792.6
+2026-02-28 00:15:24,Shivpuri,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,78358.53,71567.31,6791.22,9.49,1.0949,2.05,1.56,2741.88,0.95,-5.08,7433.98
+2026-02-28 00:15:24,Shivpuri,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,59277.22,57650.66,1626.56,2.82,1.0282,4.88,0.74,2585.88,2.53,0.41,6179.92
+2026-02-28 00:15:24,Shivpuri,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,80765.42,76363.57,4401.84,5.76,1.0576,3.55,1.43,2909.32,3.42,-5.06,8709.3
+2026-02-28 00:15:24,Vidisha,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,213019.83,161150.41,51869.42,32.19,1.3219,4.23,0.18,3594.54,0.15,3.5,5114.43
+2026-02-28 00:15:24,Vidisha,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,156187.6,119455.89,36731.71,30.75,1.3075,4.79,1.73,1537.68,0.33,-4.83,27978.39
+2026-02-28 00:15:24,Vidisha,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,105201.96,110105.79,-4903.83,-4.45,0.9555,4.22,0.3,3817.81,0.48,3.07,8848.99
+2026-02-28 00:15:24,Vidisha,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,294318.74,268447.72,25871.01,9.64,1.0964,4.18,1.17,4024.01,2.63,-1.75,35245.67
+2026-02-28 00:15:24,Vidisha,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,86564.55,83377.7,3186.84,3.82,1.0382,0.18,2.77,3277.51,5.59,2.75,8898.91
+2026-02-28 00:15:24,Vidisha,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Kodo Millet,71560.82,68395.05,3165.77,4.63,1.0463,0.05,0.04,2861.77,5.37,3.44,7603.08
+2026-02-28 00:15:24,Vidisha,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,61709.02,58826.03,2882.99,4.9,1.049,2.74,2.37,2670.23,5.88,7.51,5564.97
+2026-02-28 00:15:24,Vidisha,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,81356.83,76644.5,4712.34,6.15,1.0615,3.76,0.74,2814.1,0.04,1.99,8538.8
+2026-02-28 00:15:24,Agra,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,199515.23,156005.8,43509.43,27.89,1.2789,5.18,3.05,3726.91,3.84,-4.35,5386.2
+2026-02-28 00:15:24,Agra,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,154860.66,118946.51,35914.15,30.19,1.3019,0.1,0.9,1533.91,0.09,-1.91,27509.72
+2026-02-28 00:15:24,Agra,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,105149.71,110078.42,-4928.71,-4.48,0.9552,5.07,2.46,4004.76,5.4,-6.89,9139.67
+2026-02-28 00:15:24,Agra,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,288788.08,265902.48,22885.61,8.61,1.0861,1.49,2.11,4071.95,3.86,-4.51,37259.28
+2026-02-28 00:15:24,Agra,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,93435.26,86622.21,6813.05,7.87,1.0787,3.54,2.56,3147.39,1.4,-2.12,8919.16
+2026-02-28 00:15:24,Agra,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,74815.67,69913.98,4901.69,7.01,1.0701,4.26,0.59,2748.81,1.21,-0.81,7645.49
+2026-02-28 00:15:24,Agra,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Barnyard Millet,62690.46,59300.39,3390.07,5.72,1.0572,2.51,2.68,2662.94,5.59,9.36,5931.93
+2026-02-28 00:15:24,Agra,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,79076.43,75561.31,3515.13,4.65,1.0465,1.38,1.59,2827.85,0.53,-2.94,7734.93
+2026-02-28 00:15:24,Mathura,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,213664.18,161395.88,52268.3,32.39,1.3239,4.54,0.18,3742.2,4.27,9.48,5672.43
+2026-02-28 00:15:24,Mathura,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,162229.05,121775.02,40454.03,33.22,1.3322,3.1,0.77,1540.64,0.52,8.88,25095.9
+2026-02-28 00:15:24,Mathura,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,108395.4,111778.54,-3383.14,-3.03,0.9697,0.84,3.02,3888.1,2.33,1.83,8151.41
+2026-02-28 00:15:24,Mathura,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,276689.8,260334.75,16355.05,6.28,1.0628,0.42,2.39,4093.48,4.41,-2.5,36026.78
+2026-02-28 00:15:24,Mathura,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,88948.45,84503.43,4445.01,5.26,1.0526,0.62,1.19,3115.45,0.37,-7.23,9315.4
+2026-02-28 00:15:24,Mathura,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,77281.58,71064.74,6216.85,8.75,1.0875,4.93,1.65,2846.93,4.82,8.92,7199.54
+2026-02-28 00:15:24,Mathura,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,60207.04,58100.07,2106.97,3.63,1.0363,1.6,2.11,2658.2,5.4,-2.6,6048.95
+2026-02-28 00:15:24,Mathura,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,76575.16,74373.2,2201.96,2.96,1.0296,4.29,0.2,2851.64,1.37,-5.06,7775.26
+2026-02-28 00:15:24,Mainpuri,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,214816.59,161834.89,52981.7,32.74,1.3274,1.46,1.65,3727.08,3.85,7.99,4825.72
+2026-02-28 00:15:24,Mainpuri,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,152748.49,118135.71,34612.78,29.3,1.293,2.03,1.11,1541.83,0.6,4.29,25116.54
+2026-02-28 00:15:24,Mainpuri,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,100357.68,107568.31,-7210.63,-6.7,0.933,2.36,1.68,3936.27,3.6,6.81,8842.53
+2026-02-28 00:15:24,Mainpuri,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,276639.72,260311.71,16328.02,6.27,1.0627,4.99,0.61,3972.88,1.33,-7.52,33482.04
+2026-02-28 00:15:24,Mainpuri,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,86542.66,83367.37,3175.29,3.81,1.0381,4.98,1.69,3242.74,4.47,6.19,8363.21
+2026-02-28 00:15:24,Mainpuri,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,77530.72,71181.0,6349.72,8.92,1.0892,0.94,0.09,2843.89,4.71,9.72,6859.48
+2026-02-28 00:15:24,Mainpuri,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Barnyard Millet,62084.45,59007.49,3076.97,5.21,1.0521,3.52,2.01,2583.59,2.44,-5.52,5407.98
+2026-02-28 00:15:24,Mainpuri,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,77151.28,74646.86,2504.42,3.36,1.0336,3.43,1.0,2927.79,4.08,-0.64,8479.94
+2026-02-28 00:15:24,Etawah,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,207027.41,158867.59,48159.83,30.31,1.3031,0.96,1.97,3633.01,1.23,5.77,5378.81
+2026-02-28 00:15:24,Etawah,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,152702.01,118117.87,34584.14,29.28,1.2928,0.9,0.02,1560.36,1.81,-2.7,30146.75
+2026-02-28 00:15:24,Etawah,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,105347.94,110182.25,-4834.31,-4.39,0.9561,4.77,2.14,3828.86,0.77,3.69,8857.61
+2026-02-28 00:15:24,Etawah,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,275596.55,259831.63,15764.92,6.07,1.0607,0.35,1.44,4139.8,5.59,-8.84,33571.58
+2026-02-28 00:15:24,Etawah,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,86544.95,83368.45,3176.5,3.81,1.0381,2.85,2.92,3247.44,4.62,3.49,8455.99
+2026-02-28 00:15:24,Etawah,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,78723.78,71737.77,6986.02,9.74,1.0974,2.71,1.71,2724.54,0.31,-6.68,7026.6
+2026-02-28 00:15:24,Etawah,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,61231.25,58595.11,2636.15,4.5,1.045,5.01,0.89,2604.63,3.28,1.07,6445.78
+2026-02-28 00:15:24,Etawah,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,83866.44,77836.56,6029.88,7.75,1.0775,4.49,2.97,2881.18,2.42,-7.17,7927.8
+2026-02-28 00:15:24,Firozabad,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,209044.43,159635.97,49408.46,30.95,1.3095,0.12,2.38,3711.25,3.41,-7.86,5383.12
+2026-02-28 00:15:24,Firozabad,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,152668.91,118105.16,34563.75,29.27,1.2927,3.88,2.1,1621.05,5.77,-5.56,24994.04
+2026-02-28 00:15:24,Firozabad,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,102769.87,108831.84,-6061.96,-5.57,0.9443,2.07,0.67,3877.36,2.05,8.16,9394.64
+2026-02-28 00:15:24,Firozabad,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,303302.22,272581.99,30720.23,11.27,1.1127,1.01,0.33,4141.05,5.62,5.78,40072.11
+2026-02-28 00:15:24,Firozabad,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,88099.64,84102.61,3997.03,4.75,1.0475,3.51,1.93,3203.73,3.21,-4.76,8599.77
+2026-02-28 00:15:24,Firozabad,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,76285.94,70600.1,5685.83,8.05,1.0805,4.13,0.21,2718.89,0.11,-7.62,6770.09
+2026-02-28 00:15:24,Firozabad,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,58659.66,57352.17,1307.49,2.28,1.0228,4.47,2.17,2602.88,3.21,0.54,6009.38
+2026-02-28 00:15:24,Firozabad,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,83238.48,77538.28,5700.2,7.35,1.0735,1.26,1.32,2836.59,0.84,-2.19,8091.67
+2026-02-28 00:15:24,Dharmapuri,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,206511.91,158671.2,47840.71,30.15,1.3015,2.18,1.05,3685.76,2.7,-3.95,4918.89
+2026-02-28 00:15:24,Dharmapuri,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,155425.92,119163.5,36262.42,30.43,1.3043,2.19,1.22,1534.75,0.14,-1.76,26377.61
+2026-02-28 00:15:24,Dharmapuri,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,103181.59,109047.5,-5865.91,-5.38,0.9462,2.28,2.86,3930.18,3.44,-8.49,8947.02
+2026-02-28 00:15:24,Dharmapuri,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,277186.72,260563.44,16623.28,6.38,1.0638,2.8,2.57,4154.39,5.96,5.71,38273.11
+2026-02-28 00:15:24,Dharmapuri,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,88260.75,84178.69,4082.06,4.85,1.0485,2.68,1.61,3269.09,5.32,2.91,9743.2
+2026-02-28 00:15:24,Dharmapuri,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,74135.43,69596.53,4538.89,6.52,1.0652,4.12,0.54,2805.33,3.29,-0.53,7164.69
+2026-02-28 00:15:24,Dharmapuri,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,59638.3,57825.18,1813.12,3.14,1.0314,0.13,2.09,2583.41,2.44,8.33,6192.9
+2026-02-28 00:15:24,Dharmapuri,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,77051.07,74599.26,2451.81,3.29,1.0329,3.15,3.09,2908.09,3.38,2.27,8654.96
+2026-02-28 00:15:24,Namakkal,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,209237.87,159709.67,49528.21,31.01,1.3101,2.41,0.02,3697.94,3.04,-3.52,4991.53
+2026-02-28 00:15:24,Namakkal,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,155408.45,119156.79,36251.66,30.42,1.3042,1.85,0.87,1542.97,0.68,-2.92,25343.3
+2026-02-28 00:15:24,Namakkal,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,105825.63,110432.47,-4606.84,-4.17,0.9583,0.9,2.15,3923.16,3.25,0.53,8447.03
+2026-02-28 00:15:24,Namakkal,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,291116.8,266974.17,24142.63,9.04,1.0904,0.89,1.93,4039.31,3.02,-5.54,33847.35
+2026-02-28 00:15:24,Namakkal,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,93968.86,86874.18,7094.68,8.17,1.0817,2.3,0.93,3203.55,3.21,-1.75,8135.09
+2026-02-28 00:15:24,Namakkal,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,72762.51,68955.84,3806.67,5.52,1.0552,0.93,2.53,2774.85,2.17,3.78,7303.13
+2026-02-28 00:15:24,Namakkal,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Barnyard Millet,62333.53,59127.87,3205.66,5.42,1.0542,1.9,0.47,2619.06,3.85,-1.75,6562.73
+2026-02-28 00:15:24,Namakkal,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,76754.5,74458.39,2296.11,3.08,1.0308,3.07,2.52,2881.03,2.42,-5.28,8066.27
+2026-02-28 00:15:24,Salem,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,211856.43,160707.21,51149.22,31.83,1.3183,1.0,2.46,3744.01,4.32,-0.02,5402.24
+2026-02-28 00:15:24,Salem,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,149613.36,116932.23,32681.13,27.95,1.2795,1.57,1.13,1619.78,5.69,4.42,25245.52
+2026-02-28 00:15:24,Salem,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,101723.2,108283.58,-6560.38,-6.06,0.9394,4.51,0.21,4009.6,5.53,0.34,8939.58
+2026-02-28 00:15:24,Salem,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,300892.3,271472.93,29419.37,10.84,1.1084,4.68,1.98,4042.67,3.11,-0.65,35055.75
+2026-02-28 00:15:24,Salem,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,89286.65,84663.14,4623.51,5.46,1.0546,4.96,0.96,3231.39,4.1,-5.05,8399.26
+2026-02-28 00:15:24,Salem,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,76309.33,70611.02,5698.31,8.07,1.0807,3.65,1.22,2831.94,4.27,9.63,8151.8
+2026-02-28 00:15:24,Salem,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,58335.56,57195.52,1140.04,1.99,1.0199,3.98,2.55,2672.9,5.98,-3.36,6061.11
+2026-02-28 00:15:24,Salem,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Proso Millet,80444.93,76211.34,4233.59,5.56,1.0556,4.84,0.38,2824.2,0.4,-2.52,8130.91
+2026-02-28 00:15:24,Tiruvannamalai,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,209509.6,159813.18,49696.42,31.1,1.311,4.9,2.52,3720.93,3.68,-3.37,4708.31
+2026-02-28 00:15:24,Tiruvannamalai,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,148706.64,116584.16,32122.48,27.55,1.2755,2.6,1.77,1561.99,1.92,3.6,26670.82
+2026-02-28 00:15:24,Tiruvannamalai,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,108368.17,111764.28,-3396.11,-3.04,0.9696,4.09,2.01,3975.51,4.63,-7.97,8921.24
+2026-02-28 00:15:24,Tiruvannamalai,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,284780.64,264058.22,20722.42,7.85,1.0785,4.02,2.07,3949.22,0.73,-4.96,39411.31
+2026-02-28 00:15:24,Tiruvannamalai,Little Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Little Millet,94493.67,87122.01,7371.66,8.46,1.0846,3.79,2.6,3245.62,4.56,4.29,8865.97
+2026-02-28 00:15:24,Tiruvannamalai,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,74317.61,69681.55,4636.06,6.65,1.0665,2.99,1.92,2842.15,4.64,-9.54,8234.96
+2026-02-28 00:15:24,Tiruvannamalai,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,57157.34,56626.05,531.29,0.94,1.0094,3.57,2.06,2570.83,1.94,-5.17,5753.95
+2026-02-28 00:15:24,Tiruvannamalai,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,78249.23,75168.38,3080.84,4.1,1.041,3.34,3.0,2953.7,5.0,0.68,7334.43
+2026-02-28 00:15:24,Villupuram,Pearl Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Pearl Millet,200405.66,156345.01,44060.65,28.18,1.2818,2.39,0.98,3639.85,1.42,-8.09,5655.9
+2026-02-28 00:15:24,Villupuram,Finger Millet,Agmarknet+FCI+MoA (data.gov.in),2,High Risk,Finger Millet,153476.94,118415.34,35061.6,29.61,1.2961,0.94,0.01,1615.32,5.4,2.76,27063.41
+2026-02-28 00:15:24,Villupuram,Sorghum,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Sorghum,101597.43,108217.7,-6620.27,-6.12,0.9388,2.81,1.94,3952.21,4.02,-7.71,7977.17
+2026-02-28 00:15:24,Villupuram,Foxtail Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Foxtail Millet,281671.58,262627.41,19044.18,7.25,1.0725,4.6,1.76,4069.45,3.79,-2.78,34392.71
+2026-02-28 00:15:24,Villupuram,Little Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Little Millet,85525.76,82887.16,2638.6,3.18,1.0318,1.41,0.14,3125.69,0.7,9.51,9892.46
+2026-02-28 00:15:24,Villupuram,Kodo Millet,Agmarknet+FCI+MoA (data.gov.in),1,Moderate Risk,Kodo Millet,75929.66,70433.84,5495.82,7.8,1.078,1.42,2.42,2841.34,4.62,8.3,7845.41
+2026-02-28 00:15:24,Villupuram,Barnyard Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Barnyard Millet,61211.42,58585.52,2625.9,4.48,1.0448,5.02,1.19,2598.76,3.04,9.69,5681.04
+2026-02-28 00:15:24,Villupuram,Proso Millet,Agmarknet+FCI+MoA (data.gov.in),0,Low Risk,Proso Millet,76517.88,74345.99,2171.89,2.92,1.0292,0.18,0.11,2821.7,0.31,-2.68,8123.37

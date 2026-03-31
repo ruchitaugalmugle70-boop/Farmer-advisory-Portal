@@ -19,28 +19,22 @@ def register():
     district = request.form.get("district")
     taluka = request.form.get("taluka")
 
-    # Files
     aadhar_file = request.files.get("aadhar")
     land_file = request.files.get("land_record")
     crop_photo = request.files.get("crop_photo")
 
-    # Validation
     if not all([name, password, mobile, area, state, district, taluka, aadhar_file, land_file, crop_photo]):
         return jsonify({"error": "All fields required"}), 400
 
-    # Check if mobile already exists
     if db.farmers.find_one({"mobile": mobile}):
         return jsonify({"error": "Mobile already registered"}), 400
 
-    # Hash password (FIXED METHOD)
     hashed_password = generate_password_hash(password, method="pbkdf2:sha256")
 
-    # Secure filenames
     aadhar_filename = secure_filename(aadhar_file.filename)
     land_filename = secure_filename(land_file.filename)
     crop_filename = secure_filename(crop_photo.filename)
 
-    # Save paths
     aadhar_path = os.path.join("uploads/aadhar", aadhar_filename)
     land_path = os.path.join("uploads/land", land_filename)
     crop_path = os.path.join("uploads/crop_photos", crop_filename)
@@ -60,12 +54,14 @@ def register():
         "aadhar_path": aadhar_path,
         "land_record_path": land_path,
         "crop_photo_path": crop_path,
-        "verified": False
+        "approved": False
     }
 
     db.farmers.insert_one(farmer)
 
-    return jsonify({"message": "Farmer Registered Successfully"}), 201
+    return jsonify({
+        "message": "Farmer Registered Successfully. Waiting for Government Approval"
+    }), 201
 
 
 # ---------------- LOGIN ----------------
@@ -95,9 +91,24 @@ def login():
     if not check_password_hash(farmer["password"], password):
         return jsonify({"error": "Invalid password"}), 401
 
+    if not farmer.get("approved", False):
+        return jsonify({
+            "error": "Your account is not approved by Government yet"
+        }), 403
+
     access_token = create_access_token(identity=str(farmer["_id"]))
 
+    # ✅ ONLY THIS PART ADDED (NO LOGIC CHANGED)
     return jsonify({
         "message": "Login Successful",
-        "access_token": access_token
+        "access_token": access_token,
+        "farmer": {
+            "id": str(farmer["_id"]),
+            "name": farmer.get("name"),
+            "mobile": farmer.get("mobile"),
+            "area": farmer.get("area"),
+            "state": farmer.get("state"),
+            "district": farmer.get("district"),
+            "taluka": farmer.get("taluka"),
+        }
     }), 200

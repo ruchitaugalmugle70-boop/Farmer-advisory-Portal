@@ -1,13 +1,39 @@
-# Ignore virtual environments
+# Virtual environments
 venv/
 Backend/venv/
+.venv/
+env/
 
-# Ignore Python cache
+# Python cache & logs
 __pycache__/
 *.pyc
+ml_log.txt
+*.log
 
-# Ignore uploads
+# Uploads
 uploads/
+subsidy_damage/
+subsidy_bills/
 
-# Ignore environment files
+# Environment
 .env
+
+# Mobile / Flutter
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+ios/.generated/
+android/.gradle/
+android/app/build/
+
+# IDE / System
+.DS_Store
+.vscode/
+.idea/
+
+# Archives
+*.zip
+*.rar
+*.7z

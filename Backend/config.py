@@ -4,7 +4,21 @@ from dotenv import load_dotenv
 load_dotenv()
 
 class Config:
-    MONGO_URI = "mongodb://localhost:27017/"
-    DB_NAME = "farmer_advisory"
-    JWT_SECRET_KEY = "super-secret-key"
-    WEATHER_API_KEY="09382f3811b878954f982e175b72ee69"
+
+    # MongoDB
+    MONGO_URI = os.getenv("MONGO_URI")
+    DB_NAME = os.getenv("DB_NAME")
+
+    # JWT
+    JWT_SECRET_KEY = os.getenv("JWT_SECRET_KEY")
+
+    # APIs
+    WEATHER_API_KEY = os.getenv("WEATHER_API_KEY")
+    MANDI_API_KEY = os.getenv("MANDI_API_KEY")
+
+    # Server
+    SERVER_HOST = os.getenv("SERVER_HOST", "0.0.0.0")
+    SERVER_PORT = int(os.getenv("SERVER_PORT", 5001))
+
+    # Base URL
+    BASE_URL = os.getenv("BASE_URL")

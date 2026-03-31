@@ -1,0 +1,23 @@
+{
+    "folders": [
+        {
+            "path": ".",
+            "name": "Root"
+        },
+        {
+            "path": "Backend",
+            "name": "Backend"
+        },
+        {
+            "path": "ml backend",
+            "name": "ML Backend"
+        },
+        {
+            "path": "frontend",
+            "name": "Frontend"
+        }
+    ],
+    "settings": {
+        "python.defaultInterpreterPath": "${workspaceFolder}/venv/bin/python"
+    }
+}

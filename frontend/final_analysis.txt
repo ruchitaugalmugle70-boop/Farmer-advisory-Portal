@@ -1,0 +1,120 @@
+Analyzing frontend...                                           
+
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:74:27 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:75:38 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:76:32 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:77:35 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:78:43 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:79:43 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:82:37 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:83:38 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:84:41 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:87:39 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:88:49 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:89:46 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:90:48 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:92:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:94:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/main.dart:95:42 • prefer_const_constructors
+   info • The file name 'Market_place_screen.dart' isn't a lower_case_with_underscores identifier • lib/screens/Market_place_screen.dart:1:1 • file_names
+   info • Don't use 'BuildContext's across async gaps • lib/screens/Market_place_screen.dart:42:26 • use_build_context_synchronously
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/Market_place_screen.dart:203:62 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/Market_place_screen.dart:204:60 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/browse_equipment_screen.dart:8:9 • use_super_parameters
+   info • Use 'const' with the constructor to improve performance • lib/screens/buyer_auth_screen.dart:30:20 • prefer_const_constructors
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/buyer_auth_screen.dart:63:41 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/screens/buyer_login_screen.dart:31:9 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/buyer_login_screen.dart:40:28 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/buyer_register_screen.dart:33:28 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/buyer_register_screen.dart:36:38 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/buyer_register_screen.dart:38:28 • use_build_context_synchronously
+   info • Parameter 'key' could be a super parameter • lib/screens/connection_test_screen.dart:6:9 • use_super_parameters
+   info • Don't invoke 'print' in production code • lib/screens/connection_test_screen.dart:42:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/connection_test_screen.dart:54:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/connection_test_screen.dart:63:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/connection_test_screen.dart:69:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/connection_test_screen.dart:81:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/connection_test_screen.dart:90:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/connection_test_screen.dart:96:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/connection_test_screen.dart:119:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/screens/connection_test_screen.dart:130:7 • avoid_print
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/connection_test_screen.dart:230:28 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/connection_test_screen.dart:231:26 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/equipment_detail_screen.dart:9:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/screens/equipment_home_screen.dart:6:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/farmer_dashboard_screen.dart:296:33 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/screens/government_login_screen.dart:37:11 • use_build_context_synchronously
+   info • Use 'const' with the constructor to improve performance • lib/screens/government_login_screen.dart:38:45 • prefer_const_constructors
+   info • Don't use 'BuildContext's across async gaps • lib/screens/government_login_screen.dart:51:11 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/government_login_screen.dart:57:28 • use_build_context_synchronously
+   info • Parameter 'key' could be a super parameter • lib/screens/list_equipment_screen.dart:8:9 • use_super_parameters
+   info • Don't use 'BuildContext's across async gaps • lib/screens/list_equipment_screen.dart:61:28 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/list_equipment_screen.dart:64:21 • use_build_context_synchronously
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/list_equipment_screen.dart:102:25 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/market_price_screen.dart:5:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/screens/ml/commodity_analysis_screen.dart:6:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/ml/commodity_analysis_screen.dart:198:21 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/ml/crop_recommendation_screen.dart:6:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/screens/ml/millet_registration_screen.dart:11:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/screens/ml/millet_tracking_screen.dart:9:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/ml/millet_tracking_screen.dart:130:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/ml/millet_tracking_screen.dart:184:33 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/ml/millet_tracking_screen.dart:196:32 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/ml/millet_tracking_screen.dart:286:40 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/ml/millet_tracking_screen.dart:288:59 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/screens/ml/ml_dashboard_screen.dart:11:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/ml/ml_dashboard_screen.dart:161:50 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/ml/ml_dashboard_screen.dart:217:35 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/screens/ml/ml_dashboard_screen.dart:230:17 • prefer_const_constructors
+   info • Parameter 'key' could be a super parameter • lib/screens/ml/risk_calculator_screen.dart:8:9 • use_super_parameters
+   info • Use 'const' with the constructor to improve performance • lib/screens/ml/risk_calculator_screen.dart:524:30 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/screens/ml/risk_calculator_screen.dart:526:32 • prefer_const_constructors
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • lib/screens/ml/risk_calculator_screen.dart:528:37 • prefer_const_literals_to_create_immutables
+   info • Unnecessary use of 'toList' in a spread • lib/screens/ml/risk_calculator_screen.dart:633:32 • unnecessary_to_list_in_spreads
+   info • Parameter 'key' could be a super parameter • lib/screens/ml/yield_prediction_screen.dart:6:9 • use_super_parameters
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/ml/yield_prediction_screen.dart:184:54 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/ml/yield_prediction_screen.dart:232:56 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/screens/register_millet_screen.dart:94:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/register_millet_screen.dart:97:23 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/register_millet_screen.dart:99:30 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/register_millet_screen.dart:106:28 • use_build_context_synchronously
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/screens/register_millet_screen.dart:136:15 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/screens/register_screen.dart:66:26 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/register_screen.dart:71:45 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/screens/register_screen.dart:79:9 • use_build_context_synchronously
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/screens/register_screen.dart:201:43 • deprecated_member_use
+   info • Use 'const' with the constructor to improve performance • lib/screens/subsidy_screen.dart:281:29 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/screens/subsidy_screen.dart:282:29 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/screens/subsidy_screen.dart:284:40 • prefer_const_constructors
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:14:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:27:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:28:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:42:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:66:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:94:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:95:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:109:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:125:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:138:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:139:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/auth_service.dart:153:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:12:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:30:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:38:15 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:46:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:50:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:57:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:75:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:83:15 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:89:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:97:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:123:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:131:15 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:137:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:145:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:165:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:173:15 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:179:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/services/ml_service.dart:187:7 • avoid_print
+
+116 issues found. (ran in 2.1s)

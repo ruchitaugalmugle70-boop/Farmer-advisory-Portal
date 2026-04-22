@@ -2,6 +2,8 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:http/http.dart' as http;
+import 'package:provider/provider.dart';
+import '../providers/language_provider.dart';
 import '../config/api_config.dart';
 
 class SubsidyScreen extends StatefulWidget {
@@ -34,10 +36,10 @@ class _SubsidyScreenState extends State<SubsidyScreen> {
     if (picked != null) setState(() => seedBill = File(picked.path));
   }
 
-  Future<void> applySubsidy() async {
+  Future<void> applySubsidy(LanguageProvider langProvider) async {
     if (damagePhoto == null || seedBill == null) {
       setState(() {
-        statusMessage = "⚠️ Please upload both a damage photo and seed bill.";
+        statusMessage = langProvider.translate('upload_both');
         isSuccess = false;
       });
       return;
@@ -67,14 +69,14 @@ class _SubsidyScreenState extends State<SubsidyScreen> {
 
       if (response.statusCode == 200) {
         setState(() {
-          statusMessage = "✅ Subsidy application submitted successfully!";
+          statusMessage = langProvider.translate('success_msg');
           isSuccess = true;
           damagePhoto = null;
           seedBill = null;
         });
       } else {
         setState(() {
-          statusMessage = "❌ Submission failed. Please try again.";
+          statusMessage = langProvider.translate('error_msg');
           isSuccess = false;
         });
       }
@@ -90,10 +92,12 @@ class _SubsidyScreenState extends State<SubsidyScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final langProvider = Provider.of<LanguageProvider>(context);
+
     return Scaffold(
       backgroundColor: lightGreen,
       appBar: AppBar(
-        title: const Text("Subsidy Application"),
+        title: Text(langProvider.translate('apply_subsidy')),
         backgroundColor: primaryGreen,
         foregroundColor: Colors.white,
       ),
@@ -144,18 +148,19 @@ class _SubsidyScreenState extends State<SubsidyScreen> {
             ),
 
             const SizedBox(height: 24),
-            const Text("Required Documents",
-                style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
+            Text(langProvider.translate('required_docs'),
+                style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold)),
             const SizedBox(height: 4),
-            Text("Please attach a live damage photo and your seed purchase bill.",
+            Text(langProvider.translate('subsidy_instruction'),
                 style: TextStyle(color: Colors.grey.shade600, fontSize: 13)),
 
             const SizedBox(height: 16),
 
             // ── Damage Photo ──
             _documentCard(
-              label: "Crop Damage Photo",
-              subtitle: "Take a live photo of the damaged crop",
+              langProvider: langProvider,
+              label: langProvider.translate('damage_photo'),
+              subtitle: langProvider.translate('damage_subtitle'),
               icon: Icons.camera_alt,
               file: damagePhoto,
               onTap: pickDamagePhoto,
@@ -166,8 +171,9 @@ class _SubsidyScreenState extends State<SubsidyScreen> {
 
             // ── Seed Bill ──
             _documentCard(
-              label: "Seed Purchase Bill",
-              subtitle: "Upload from gallery (invoice/receipt)",
+              langProvider: langProvider,
+              label: langProvider.translate('seed_bill'),
+              subtitle: langProvider.translate('bill_subtitle'),
               icon: Icons.receipt_long,
               file: seedBill,
               onTap: pickSeedBill,
@@ -199,7 +205,7 @@ class _SubsidyScreenState extends State<SubsidyScreen> {
             SizedBox(
               width: double.infinity,
               child: ElevatedButton.icon(
-                onPressed: isLoading ? null : applySubsidy,
+                onPressed: isLoading ? null : () => applySubsidy(langProvider),
                 icon: isLoading
                     ? const SizedBox(
                         height: 18,
@@ -207,7 +213,9 @@ class _SubsidyScreenState extends State<SubsidyScreen> {
                         child: CircularProgressIndicator(
                             color: Colors.white, strokeWidth: 2))
                     : const Icon(Icons.send),
-                label: Text(isLoading ? "Submitting..." : "Submit Application"),
+                label: Text(isLoading
+                    ? langProvider.translate('submitting')
+                    : langProvider.translate('submit')),
                 style: ElevatedButton.styleFrom(
                   backgroundColor: primaryGreen,
                   foregroundColor: Colors.white,
@@ -225,6 +233,7 @@ class _SubsidyScreenState extends State<SubsidyScreen> {
   }
 
   Widget _documentCard({
+    required LanguageProvider langProvider,
     required String label,
     required String subtitle,
     required IconData icon,
@@ -266,12 +275,12 @@ class _SubsidyScreenState extends State<SubsidyScreen> {
                           color: color,
                           borderRadius: BorderRadius.circular(20),
                         ),
-                        child: const Row(
+                        child: Row(
                           mainAxisSize: MainAxisSize.min,
                           children: [
                             Icon(Icons.check, color: Colors.white, size: 14),
                             SizedBox(width: 4),
-                            Text("Uploaded",
+                            Text(langProvider.translate('uploaded'),
                                 style: TextStyle(
                                     color: Colors.white, fontSize: 12)),
                           ],

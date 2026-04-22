@@ -1,6 +1,8 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:provider/provider.dart';
+import '../providers/language_provider.dart';
 import '../services/crop_service.dart';
 import '../services/millet_service.dart';
 
@@ -175,9 +177,11 @@ class _CropSuggestionScreenState extends State<CropSuggestionScreen>
 
   @override
   Widget build(BuildContext context) {
+    final langProvider = Provider.of<LanguageProvider>(context);
+
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Crop Tools"),
+        title: Text(langProvider.translate('crop_tools')),
         backgroundColor: const Color(0xFF2E7D32),
         foregroundColor: Colors.white,
         bottom: TabBar(
@@ -185,17 +189,21 @@ class _CropSuggestionScreenState extends State<CropSuggestionScreen>
           labelColor: Colors.white,
           unselectedLabelColor: Colors.white60,
           indicatorColor: Colors.amber,
-          tabs: const [
-            Tab(icon: Icon(Icons.analytics_outlined), text: "Check Risk"),
-            Tab(icon: Icon(Icons.grass), text: "Register Millet"),
+          tabs: [
+            Tab(
+                icon: const Icon(Icons.analytics_outlined),
+                text: langProvider.translate('check_risk')),
+            Tab(
+                icon: const Icon(Icons.grass),
+                text: langProvider.translate('register_millet')),
           ],
         ),
       ),
       body: TabBarView(
         controller: _tabController,
         children: [
-          _buildCheckRiskTab(),
-          _buildRegisterMilletTab(),
+          _buildCheckRiskTab(langProvider),
+          _buildRegisterMilletTab(langProvider),
         ],
       ),
     );
@@ -205,22 +213,28 @@ class _CropSuggestionScreenState extends State<CropSuggestionScreen>
   // TAB 1: CHECK RISK
   // ─────────────────────────────────────────
 
-  Widget _buildCheckRiskTab() {
+  Widget _buildCheckRiskTab(LanguageProvider langProvider) {
     return SingleChildScrollView(
       padding: const EdgeInsets.all(16),
       child: Column(
         children: [
-          _inputField(controller: cropController, label: "Crop Name", icon: Icons.eco),
+          _inputField(
+              controller: cropController,
+              label: langProvider.translate('crop_name'),
+              icon: Icons.eco),
           _inputField(
             controller: acresController,
-            label: "Acres",
+            label: langProvider.translate('acres'),
             icon: Icons.landscape,
             type: TextInputType.number,
           ),
-          _inputField(controller: seasonController, label: "Season (e.g. Kharif)", icon: Icons.wb_sunny_outlined),
+          _inputField(
+              controller: seasonController,
+              label: langProvider.translate('season_label'),
+              icon: Icons.wb_sunny_outlined),
           _inputField(
             controller: dateController,
-            label: "Expected Harvest Date (YYYY-MM-DD)",
+            label: langProvider.translate('harvest_date'),
             icon: Icons.calendar_today,
           ),
           const SizedBox(height: 6),
@@ -233,31 +247,35 @@ class _CropSuggestionScreenState extends State<CropSuggestionScreen>
                   ? const SizedBox(
                       height: 18,
                       width: 18,
-                      child: CircularProgressIndicator(color: Colors.white, strokeWidth: 2))
-                  : const Text("Check Risk"),
+                      child: CircularProgressIndicator(
+                          color: Colors.white, strokeWidth: 2))
+                  : Text(langProvider.translate('check_risk')),
               style: ElevatedButton.styleFrom(
                 backgroundColor: const Color(0xFF2E7D32),
                 foregroundColor: Colors.white,
                 padding: const EdgeInsets.symmetric(vertical: 14),
-                shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+                shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(10)),
               ),
             ),
           ),
-          if (result != null) _buildRiskCard(),
+          if (result != null) _buildRiskCard(langProvider),
         ],
       ),
     );
   }
 
-  Widget _buildRiskCard() {
+  Widget _buildRiskCard(LanguageProvider langProvider) {
     if (result!.containsKey("error")) {
       return Padding(
         padding: const EdgeInsets.only(top: 16),
-        child: Text(result!["error"], style: const TextStyle(color: Colors.red)),
+        child:
+            Text(result!["error"], style: const TextStyle(color: Colors.red)),
       );
     }
 
-    final production = (result!["predicted_production_tons"] as num?)?.toDouble();
+    final production =
+        (result!["predicted_production_tons"] as num?)?.toDouble();
     final demand = (result!["predicted_demand_tons"] as num?)?.toDouble();
     final risk = result!["risk_level"] ?? "UNKNOWN";
 
@@ -283,17 +301,18 @@ class _CropSuggestionScreenState extends State<CropSuggestionScreen>
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text("AI Crop Prediction",
-                style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+            Text(langProvider.translate('ai_prediction'),
+                style:
+                    const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
             const SizedBox(height: 14),
             _statRow(Icons.agriculture, Colors.green,
-                "Production: ${production?.toStringAsFixed(2) ?? 'N/A'} MT"),
+                "${langProvider.translate('production')}: ${production?.toStringAsFixed(2) ?? 'N/A'} MT"),
             const SizedBox(height: 8),
             _statRow(Icons.bar_chart, Colors.blue,
-                "Demand: ${demand?.toStringAsFixed(2) ?? 'N/A'} MT"),
+                "${langProvider.translate('demand')}: ${demand?.toStringAsFixed(2) ?? 'N/A'} MT"),
             const SizedBox(height: 8),
             _statRow(Icons.trending_up, Colors.purple,
-                "Surplus: ${surplus.toStringAsFixed(2)} %"),
+                "${langProvider.translate('surplus')}: ${surplus.toStringAsFixed(2)} %"),
             const SizedBox(height: 16),
             Container(
               width: double.infinity,
@@ -304,9 +323,11 @@ class _CropSuggestionScreenState extends State<CropSuggestionScreen>
                 borderRadius: BorderRadius.circular(10),
               ),
               child: Text(
-                "Risk Level: $risk",
+                "${langProvider.translate('risk_level')}: $risk",
                 style: TextStyle(
-                    fontSize: 18, fontWeight: FontWeight.bold, color: riskColor),
+                    fontSize: 18,
+                    fontWeight: FontWeight.bold,
+                    color: riskColor),
               ),
             ),
 
@@ -317,18 +338,19 @@ class _CropSuggestionScreenState extends State<CropSuggestionScreen>
                 width: double.infinity,
                 child: OutlinedButton.icon(
                   onPressed: isLoadingSuggestions ? null : fetchSuggestions,
-                  icon: isLoadingSuggestions
-                      ? const SizedBox(
-                          height: 16,
-                          width: 16,
-                          child: CircularProgressIndicator(strokeWidth: 2))
-                      : const Icon(Icons.lightbulb_outline, color: Color(0xFF0B5D1E)),
-                  label: Text(
-                    isLoadingSuggestions
-                        ? "Loading suggestions..."
-                        : "🌾 See Suggested Crops",
-                    style: const TextStyle(color: Color(0xFF0B5D1E)),
-                  ),
+                    icon: isLoadingSuggestions
+                        ? const SizedBox(
+                            height: 16,
+                            width: 16,
+                            child: CircularProgressIndicator(strokeWidth: 2))
+                        : const Icon(Icons.lightbulb_outline,
+                            color: Color(0xFF0B5D1E)),
+                    label: Text(
+                      isLoadingSuggestions
+                          ? langProvider.translate('loading_suggestions')
+                          : "🌾 ${langProvider.translate('see_suggested_crops')}",
+                      style: const TextStyle(color: Color(0xFF0B5D1E)),
+                    ),
                   style: OutlinedButton.styleFrom(
                     side: const BorderSide(color: Color(0xFF0B5D1E)),
                     shape: RoundedRectangleBorder(
@@ -342,8 +364,8 @@ class _CropSuggestionScreenState extends State<CropSuggestionScreen>
             // ── SUGGESTIONS LIST ──
             if (showSuggestions && suggestionsData != null) ...[
               const SizedBox(height: 16),
-              const Text("✨ Proactive Crop Suggestions",
-                  style: TextStyle(
+              Text("✨ ${langProvider.translate('proactive_suggestions')}",
+                  style: const TextStyle(
                       fontWeight: FontWeight.bold,
                       fontSize: 15,
                       color: Color(0xFF0B5D1E))),
@@ -351,7 +373,7 @@ class _CropSuggestionScreenState extends State<CropSuggestionScreen>
               if ((suggestionsData!['suggestions'] as List).isEmpty)
                 Text(
                   suggestionsData!['message']?.toString() ??
-                      "No suggestions available for your region/season.",
+                      langProvider.translate('no_suggestions'),
                   style: const TextStyle(color: Colors.grey, fontSize: 13),
                 )
               else
@@ -400,39 +422,41 @@ class _CropSuggestionScreenState extends State<CropSuggestionScreen>
   // TAB 2: REGISTER MILLET
   // ─────────────────────────────────────────
 
-  Widget _buildRegisterMilletTab() {
+  Widget _buildRegisterMilletTab(LanguageProvider langProvider) {
     return SingleChildScrollView(
       padding: const EdgeInsets.all(16),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Text("Register Your Millet Planting",
-              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+          Text(langProvider.translate('register_millet'),
+              style:
+                  const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
           const SizedBox(height: 16),
           _inputField(
               controller: milletNameController,
-              label: "Millet Name (e.g. Bajra)",
+              label: langProvider.translate('millet_name_label'),
               icon: Icons.eco),
           _inputField(
               controller: milletVarietyController,
-              label: "Millet Variety",
+              label: langProvider.translate('millet_variety'),
               icon: Icons.category_outlined),
           _inputField(
             controller: regAcresController,
-            label: "Acres",
+            label: langProvider.translate('acres'),
             icon: Icons.landscape,
             type: TextInputType.number,
           ),
           _inputField(
             controller: harvestDateController,
-            label: "Expected Harvest Date (YYYY-MM-DD)",
+            label: langProvider.translate('harvest_date'),
             icon: Icons.calendar_today,
           ),
           const SizedBox(height: 10),
 
           // ── PHOTO PICKER ──
-          const Text("Planting Photo",
-              style: TextStyle(fontWeight: FontWeight.w600, fontSize: 14)),
+          Text(langProvider.translate('planting_photo'),
+              style:
+                  const TextStyle(fontWeight: FontWeight.w600, fontSize: 14)),
           const SizedBox(height: 8),
           GestureDetector(
             onTap: pickImage,
@@ -450,11 +474,12 @@ class _CropSuggestionScreenState extends State<CropSuggestionScreen>
                       child: Image.file(_pickedImage!, fit: BoxFit.cover))
                   : Column(
                       mainAxisAlignment: MainAxisAlignment.center,
-                      children: const [
-                        Icon(Icons.camera_alt, size: 48, color: Color(0xFF2E7D32)),
-                        SizedBox(height: 8),
-                        Text("Tap to take a live photo",
-                            style: TextStyle(color: Color(0xFF2E7D32))),
+                      children: [
+                        const Icon(Icons.camera_alt,
+                            size: 48, color: Color(0xFF2E7D32)),
+                        const SizedBox(height: 8),
+                        Text(langProvider.translate('tap_photo'),
+                            style: const TextStyle(color: Color(0xFF2E7D32))),
                       ],
                     ),
             ),
@@ -495,7 +520,9 @@ class _CropSuggestionScreenState extends State<CropSuggestionScreen>
                       child: CircularProgressIndicator(
                           color: Colors.white, strokeWidth: 2))
                   : const Icon(Icons.save),
-              label: Text(isRegistering ? "Registering..." : "Register Millet"),
+              label: Text(isRegistering
+                  ? langProvider.translate('registering')
+                  : langProvider.translate('register_millet')),
               style: ElevatedButton.styleFrom(
                 backgroundColor: const Color(0xFF2E7D32),
                 foregroundColor: Colors.white,

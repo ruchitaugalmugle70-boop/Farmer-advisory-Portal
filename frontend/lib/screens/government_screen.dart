@@ -385,25 +385,6 @@ class _GovernmentScreenState extends State<GovernmentScreen>
       ),
     );
   }
-
-  Widget buildCropTab() {
-    return const Center(
-      child: Text(
-        "All Registered Crops Will Appear Here",
-        style: TextStyle(fontSize: 18),
-      ),
-    );
-  }
-
-  Widget buildSuggestionTab() {
-    return const Center(
-      child: Text(
-        "AI Farm Suggestion Monitoring Panel",
-        style: TextStyle(fontSize: 18),
-      ),
-    );
-  }
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -416,8 +397,6 @@ class _GovernmentScreenState extends State<GovernmentScreen>
           tabs: const [
             Tab(icon: Icon(Icons.people), text: "Approvals"),
             Tab(icon: Icon(Icons.monetization_on), text: "Subsidies"),
-            Tab(icon: Icon(Icons.grass), text: "Crops"),
-            Tab(icon: Icon(Icons.auto_awesome), text: "AI"),
           ],
         ),
       ),
@@ -426,8 +405,6 @@ class _GovernmentScreenState extends State<GovernmentScreen>
         children: [
           buildApprovalTab(),
           buildSubsidyTab(),
-          buildCropTab(),
-          buildSuggestionTab(),
         ],
       ),
     );

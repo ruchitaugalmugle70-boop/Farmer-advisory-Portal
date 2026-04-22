@@ -1,6 +1,8 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:provider/provider.dart';
+import '../providers/language_provider.dart';
 import '../services/auth_service.dart';
 import 'login_screen.dart';
 
@@ -36,9 +38,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
   }
 
   void register() async {
+    final langProvider = Provider.of<LanguageProvider>(context, listen: false);
     if (aadharFile == null || landFile == null || cropPhotoFile == null) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text("All documents required")),
+        SnackBar(content: Text(langProvider.translate('docs_required'))),
       );
       return;
     }
@@ -63,7 +66,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text(
-          result["message"] ?? result["error"] ?? "Something went wrong",
+          result["message"] ??
+              result["error"] ??
+              Provider.of<LanguageProvider>(context, listen: false)
+                  .translate('error_generic'),
         ),
       ),
     );
@@ -96,7 +102,8 @@ class _RegisterScreenState extends State<RegisterScreen> {
     );
   }
 
-  Widget uploadCard(String title, File? file, Function() onTap) {
+  Widget uploadCard(
+      String title, File? file, Function() onTap, LanguageProvider lp) {
     return GestureDetector(
       onTap: onTap,
       child: Container(
@@ -117,7 +124,9 @@ class _RegisterScreenState extends State<RegisterScreen> {
             const SizedBox(width: 15),
             Expanded(
               child: Text(
-                file == null ? "Upload $title" : "$title Selected ✓",
+                file == null
+                    ? "${lp.translate('upload')} ${lp.translate(title)}"
+                    : "${lp.translate(title)} ${lp.translate('selected')} ✓",
                 style: const TextStyle(
                   fontWeight: FontWeight.w600,
                 ),
@@ -132,6 +141,8 @@ class _RegisterScreenState extends State<RegisterScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final langProvider = Provider.of<LanguageProvider>(context);
+
     return Scaffold(
       backgroundColor: const Color(0xFFF2F6F2),
       body: SingleChildScrollView(
@@ -156,20 +167,20 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 ),
               ),
               child: Column(
-                children: const [
-                  Icon(Icons.agriculture, size: 70, color: Colors.white),
-                  SizedBox(height: 15),
+                children: [
+                  const Icon(Icons.agriculture, size: 70, color: Colors.white),
+                  const SizedBox(height: 15),
                   Text(
-                    "Farmer Registration",
-                    style: TextStyle(
+                    langProvider.translate('farmer_reg'),
+                    style: const TextStyle(
                         fontSize: 26,
                         fontWeight: FontWeight.bold,
                         color: Colors.white),
                   ),
-                  SizedBox(height: 8),
+                  const SizedBox(height: 8),
                   Text(
-                    "Secure & Verified Onboarding",
-                    style: TextStyle(color: Colors.white70),
+                    langProvider.translate('secure_onboarding'),
+                    style: const TextStyle(color: Colors.white70),
                   ),
                 ],
               ),
@@ -195,30 +206,30 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 ),
                 child: Column(
                   children: [
-                    buildTextField(nameController, "Full Name"),
-                    buildTextField(mobileController, "Mobile Number"),
-                    buildTextField(passwordController, "Password",
+                    buildTextField(nameController, langProvider.translate('full_name')),
+                    buildTextField(mobileController, langProvider.translate('mobile_number')),
+                    buildTextField(passwordController, langProvider.translate('password'),
                         obscure: true),
-                    buildTextField(areaController, "Land Area (Acres)"),
-                    buildTextField(stateController, "State"),
-                    buildTextField(districtController, "District"),
-                    buildTextField(talukaController, "Taluka"),
+                    buildTextField(areaController, langProvider.translate('land_area')),
+                    buildTextField(stateController, langProvider.translate('state')),
+                    buildTextField(districtController, langProvider.translate('district')),
+                    buildTextField(talukaController, langProvider.translate('taluka')),
                     const SizedBox(height: 10),
-                    uploadCard("Aadhar", aadharFile, () {
+                    uploadCard("aadhar", aadharFile, () {
                       pickImage((file) {
                         setState(() => aadharFile = file);
                       });
-                    }),
-                    uploadCard("Land Record", landFile, () {
+                    }, langProvider),
+                    uploadCard("land_record", landFile, () {
                       pickImage((file) {
                         setState(() => landFile = file);
                       });
-                    }),
-                    uploadCard("Crop Photo", cropPhotoFile, () {
+                    }, langProvider),
+                    uploadCard("crop_photo", cropPhotoFile, () {
                       pickImage((file) {
                         setState(() => cropPhotoFile = file);
                       });
-                    }),
+                    }, langProvider),
                     const SizedBox(height: 25),
                     isLoading
                         ? const CircularProgressIndicator()
@@ -233,9 +244,9 @@ class _RegisterScreenState extends State<RegisterScreen> {
                                   borderRadius: BorderRadius.circular(20),
                                 ),
                               ),
-                              child: const Text(
-                                "Register",
-                                style: TextStyle(
+                              child: Text(
+                                langProvider.translate('register'),
+                                style: const TextStyle(
                                     fontSize: 18, fontWeight: FontWeight.w600),
                               ),
                             ),
@@ -245,12 +256,12 @@ class _RegisterScreenState extends State<RegisterScreen> {
                       onPressed: () {
                         Navigator.pushReplacement(
                           context,
-                          MaterialPageRoute(builder: (_) => LoginScreen()),
+                          MaterialPageRoute(builder: (_) => const LoginScreen()),
                         );
                       },
-                      child: const Text(
-                        "Already Registered? Login",
-                        style: TextStyle(
+                      child: Text(
+                        langProvider.translate('already_registered'),
+                        style: const TextStyle(
                             color: Color(0xFF0B5D1E),
                             fontWeight: FontWeight.w600),
                       ),

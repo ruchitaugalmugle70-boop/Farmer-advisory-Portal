@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import '../providers/language_provider.dart';
 import '../services/auth_service.dart';
 import 'farmer_dashboard_screen.dart';
 
@@ -47,7 +49,10 @@ class _LoginScreenState extends State<LoginScreen> {
         );
       } else {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(result["error"] ?? "Login Failed")),
+          SnackBar(
+              content: Text(result["error"] ??
+                  Provider.of<LanguageProvider>(context, listen: false)
+                      .translate('error_generic'))),
         );
       }
     } catch (e) {
@@ -58,7 +63,9 @@ class _LoginScreenState extends State<LoginScreen> {
       });
 
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text("Something went wrong")),
+        SnackBar(
+            content: Text(Provider.of<LanguageProvider>(context, listen: false)
+                .translate('error_generic'))),
       );
     }
   }
@@ -72,6 +79,8 @@ class _LoginScreenState extends State<LoginScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final langProvider = Provider.of<LanguageProvider>(context);
+
     return Scaffold(
       body: Padding(
         padding: const EdgeInsets.all(25),
@@ -87,18 +96,18 @@ class _LoginScreenState extends State<LoginScreen> {
             TextField(
               controller: mobileController,
               keyboardType: TextInputType.phone,
-              decoration: const InputDecoration(
-                labelText: "Mobile Number",
-                border: OutlineInputBorder(),
+              decoration: InputDecoration(
+                labelText: langProvider.translate('mobile_number'),
+                border: const OutlineInputBorder(),
               ),
             ),
             const SizedBox(height: 20),
             TextField(
               controller: passwordController,
               obscureText: true,
-              decoration: const InputDecoration(
-                labelText: "Password",
-                border: OutlineInputBorder(),
+              decoration: InputDecoration(
+                labelText: langProvider.translate('password'),
+                border: const OutlineInputBorder(),
               ),
             ),
             const SizedBox(height: 30),
@@ -108,7 +117,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     width: double.infinity,
                     child: ElevatedButton(
                       onPressed: login,
-                      child: const Text("Login"),
+                      child: Text(langProvider.translate('login')),
                     ),
                   ),
           ],

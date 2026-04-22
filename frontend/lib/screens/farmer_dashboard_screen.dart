@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import '../providers/language_provider.dart';
 import '../services/weather_service.dart';
 import 'crop_suggestion_screen.dart';
 import 'equipment_home_screen.dart';
@@ -47,6 +49,8 @@ class _FarmerDashboardScreenState extends State<FarmerDashboardScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final langProvider = Provider.of<LanguageProvider>(context);
+
     return Scaffold(
       backgroundColor: const Color(0xFFF4F8F4),
       body: _pages[_selectedIndex],
@@ -56,15 +60,21 @@ class _FarmerDashboardScreenState extends State<FarmerDashboardScreen> {
         selectedItemColor: const Color(0xFF0B5D1E),
         unselectedItemColor: Colors.grey,
         type: BottomNavigationBarType.fixed,
-        items: const [
-          BottomNavigationBarItem(icon: Icon(Icons.home), label: "Home"),
+        items: [
           BottomNavigationBarItem(
-              icon: Icon(Icons.show_chart), label: "Market"),
+              icon: const Icon(Icons.home), label: langProvider.translate('home')),
           BottomNavigationBarItem(
-              icon: Icon(Icons.warehouse), label: "Storage"),
-          BottomNavigationBarItem(icon: Icon(Icons.build), label: "Equipment"),
+              icon: const Icon(Icons.show_chart),
+              label: langProvider.translate('market')),
           BottomNavigationBarItem(
-              icon: Icon(Icons.volunteer_activism), label: "Subsidy"),
+              icon: const Icon(Icons.warehouse),
+              label: langProvider.translate('storage')),
+          BottomNavigationBarItem(
+              icon: const Icon(Icons.build),
+              label: langProvider.translate('equipment')),
+          BottomNavigationBarItem(
+              icon: const Icon(Icons.volunteer_activism),
+              label: langProvider.translate('subsidy')),
         ],
       ),
     );
@@ -112,6 +122,8 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final langProvider = Provider.of<LanguageProvider>(context);
+
     return SafeArea(
       child: SingleChildScrollView(
         padding: const EdgeInsets.all(16),
@@ -119,7 +131,7 @@ class _HomeScreenState extends State<HomeScreen> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              "Hello, ${widget.farmerData["name"]} 👋",
+              "${langProvider.translate('hello')}, ${widget.farmerData["name"]} 👋",
               style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 20),
@@ -128,7 +140,7 @@ class _HomeScreenState extends State<HomeScreen> {
             isLoading
                 ? const Center(child: CircularProgressIndicator())
                 : weather == null
-                    ? const Text("Weather not available")
+                    ? Text(langProvider.translate('weather_not_available'))
                     : Container(
                         width: double.infinity,
                         padding: const EdgeInsets.all(20),
@@ -142,7 +154,7 @@ class _HomeScreenState extends State<HomeScreen> {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              "Live Weather - ${widget.farmerData["district"]}",
+                              "${langProvider.translate('live_weather')} - ${widget.farmerData["district"]}",
                               style: const TextStyle(color: Colors.white70),
                             ),
                             const SizedBox(height: 10),
@@ -155,11 +167,11 @@ class _HomeScreenState extends State<HomeScreen> {
                             ),
                             const SizedBox(height: 8),
                             Text(
-                              "Humidity: ${weather!["humidity"]}%",
+                              "${langProvider.translate('humidity')}: ${weather!["humidity"]}%",
                               style: const TextStyle(color: Colors.white70),
                             ),
                             Text(
-                              "Rainfall: ${weather!["rainfall"]} mm",
+                              "${langProvider.translate('rainfall')}: ${weather!["rainfall"]} mm",
                               style: const TextStyle(color: Colors.white70),
                             ),
                           ],
@@ -168,8 +180,8 @@ class _HomeScreenState extends State<HomeScreen> {
 
             const SizedBox(height: 30),
 
-            const Text("Quick Access",
-                style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+            Text(langProvider.translate('quick_access'),
+                style: const TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
             const SizedBox(height: 15),
 
             /// QUICK ACCESS GRID
@@ -191,8 +203,9 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     );
                   },
-                  child: const ServiceCard(
-                      icon: Icons.agriculture, title: "Crop Suggestion"),
+                  child: ServiceCard(
+                      icon: Icons.agriculture,
+                      title: langProvider.translate('crop_suggestion')),
                 ),
 
                 GestureDetector(
@@ -204,8 +217,9 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     );
                   },
-                  child: const ServiceCard(
-                      icon: Icons.show_chart, title: "Market Price"),
+                  child: ServiceCard(
+                      icon: Icons.show_chart,
+                      title: langProvider.translate('market_price')),
                 ),
 
                 GestureDetector(
@@ -217,8 +231,9 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     );
                   },
-                  child: const ServiceCard(
-                      icon: Icons.warehouse, title: "Warehouse"),
+                  child: ServiceCard(
+                      icon: Icons.warehouse,
+                      title: langProvider.translate('warehouse')),
                 ),
 
                 GestureDetector(
@@ -230,8 +245,9 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     );
                   },
-                  child: const ServiceCard(
-                      icon: Icons.build, title: "Equipment Exchange"),
+                  child: ServiceCard(
+                      icon: Icons.build,
+                      title: langProvider.translate('equipment_exchange')),
                 ),
 
                 /// 🆕 NEW SELL MILLET CARD
@@ -246,8 +262,9 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     );
                   },
-                  child: const ServiceCard(
-                      icon: Icons.store, title: "Sell Millet Online"),
+                  child: ServiceCard(
+                      icon: Icons.store,
+                      title: langProvider.translate('sell_millet')),
                 ),
               ],
             )

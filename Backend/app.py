@@ -5,7 +5,7 @@ from pymongo import MongoClient
 from config import Config
 import os
 
-# ---------------- APP INIT ----------------
+# ---------------- APP INIT (RELOADED FOR NEW IP) ----------------
 app = Flask(__name__)
 CORS(app)
 

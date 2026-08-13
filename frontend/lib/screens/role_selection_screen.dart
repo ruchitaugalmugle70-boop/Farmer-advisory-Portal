@@ -62,11 +62,12 @@ class RoleSelectionScreen extends StatelessWidget {
                     const SizedBox(height: 50),
                     SizedBox(
                       height: 55,
-                      child: ElevatedButton(
+                      child: ElevatedButton.icon(
                         onPressed: () {
                           Navigator.pushNamed(context, "/farmer-auth");
                         },
-                        child: const Text(
+                        icon: const Icon(Icons.agriculture),
+                        label: const Text(
                           "Farmer Portal",
                           style: TextStyle(fontSize: 18),
                         ),
@@ -75,11 +76,12 @@ class RoleSelectionScreen extends StatelessWidget {
                     const SizedBox(height: 25),
                     SizedBox(
                       height: 55,
-                      child: ElevatedButton(
+                      child: ElevatedButton.icon(
                         onPressed: () {
                           Navigator.pushNamed(context, "/government-login");
                         },
-                        child: const Text(
+                        icon: const Icon(Icons.account_balance),
+                        label: const Text(
                           "Government Portal",
                           style: TextStyle(fontSize: 18),
                         ),
@@ -88,11 +90,12 @@ class RoleSelectionScreen extends StatelessWidget {
                     const SizedBox(height: 25),
                     SizedBox(
                       height: 55,
-                      child: ElevatedButton(
+                      child: ElevatedButton.icon(
                         onPressed: () {
                           Navigator.pushNamed(context, "/buyer-auth");
                         },
-                        child: const Text(
+                        icon: const Icon(Icons.shopping_cart),
+                        label: const Text(
                           "Buyer Portal",
                           style: TextStyle(fontSize: 18),
                         ),

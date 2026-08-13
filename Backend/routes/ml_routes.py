@@ -39,8 +39,15 @@ def predict_yield():
         temperature = request.args.get('temperature', 25)
         rainfall = request.args.get('rainfall', 100)
         humidity = request.args.get('humidity', 60)
+        crop = request.args.get('crop')
+        state = request.args.get('state')
         
         url = f"{ML_BACKEND_URL}/predict-yield?temperature={temperature}&rainfall={rainfall}&humidity={humidity}"
+        if crop:
+            url += f"&crop={crop}"
+        if state:
+            url += f"&state={state}"
+            
         response = requests.get(url, timeout=60)
         
         if response.status_code == 200:

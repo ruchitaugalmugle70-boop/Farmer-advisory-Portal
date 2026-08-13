@@ -84,6 +84,19 @@ def suggest_alternatives():
         valid_seasons = set(le_season.classes_)
         valid_commodities = set(le_current.classes_)
         
+        # Normalize inputs against training data classes (case-insensitive & alias/substring mapping)
+        matched_state = next((s for s in valid_states if s.lower() == state.lower()), None)
+        if matched_state:
+            state = matched_state
+            
+        matched_season = next((s for s in valid_seasons if s.lower() == season.lower()), None)
+        if matched_season:
+            season = matched_season
+
+        matched_commodity = next((c for c in valid_commodities if c.lower() == commodity.lower() or c.lower() in commodity.lower() or commodity.lower() in c.lower()), None)
+        if matched_commodity:
+            commodity = matched_commodity
+        
         if state not in valid_states:
             return jsonify({
                 "error": f"State '{state}' not in training data",
@@ -102,18 +115,23 @@ def suggest_alternatives():
                 "suggestions": []
             }), 400
         
-        # Encode inputs
-        state_encoded = le_state.transform([state])[0]
-        season_encoded = le_season.transform([season])[0]
-        current_encoded = le_current.transform([commodity])[0]
+        # Query risk_df directly instead of using the ML model classifier
+        alternatives_df = risk_df[
+            (risk_df['state'] == state) &
+            (risk_df['season'] == season) &
+            (risk_df['commodity'] != commodity) &
+            (risk_df['risk'].isin(['LOW', 'MEDIUM']))
+        ]
         
-        # Create feature vector (matches training: state, season, current, temp, rain, humid)
-        X = np.array([[state_encoded, season_encoded, current_encoded, temperature, rainfall, humidity]])
-        
-        # Get predictions
-        suggestions_encoded = model.predict(X)
-        suggestions_unique = np.unique(suggestions_encoded)  # Remove duplicates
-        suggestions = le_suggested.inverse_transform(suggestions_unique)
+        # If no LOW/MEDIUM alternatives are found, relax the constraint to include any alternative commodity
+        if alternatives_df.empty:
+            alternatives_df = risk_df[
+                (risk_df['state'] == state) &
+                (risk_df['season'] == season) &
+                (risk_df['commodity'] != commodity)
+            ]
+            
+        suggestions = alternatives_df['commodity'].unique()
         
         try:
             db = current_app.db
@@ -202,6 +220,19 @@ def available_crops():
         if model_data is None:
             return jsonify({"error": "ML model not available"}), 500
         
+        le_state = model_data['le_state']
+        le_season = model_data['le_season']
+        valid_states = set(le_state.classes_)
+        valid_seasons = set(le_season.classes_)
+        
+        matched_state = next((s for s in valid_states if s.lower() == state.lower()), None)
+        if matched_state:
+            state = matched_state
+            
+        matched_season = next((s for s in valid_seasons if s.lower() == season.lower()), None)
+        if matched_season:
+            season = matched_season
+            
         risk_df = model_data['risk_df']
         
         # Get all crops with LOW or MEDIUM risk

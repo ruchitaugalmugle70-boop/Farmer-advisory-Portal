@@ -8,7 +8,6 @@ import pandas as pd
 import os
 import numpy as np
 import pickle
-from sklearn.linear_model import LinearRegression
 
 # ==================================================
 # BASE PATH (FIXED)
@@ -41,19 +40,24 @@ else:
 app = FastAPI(title="Commodity Data API", version="2.0")
 
 # ==================================================
-# SIMPLE YIELD MODEL (ML)
+# REAL YIELD MODEL (trained on production.csv data)
 # ==================================================
-X = np.array([
-    [30, 60, 70],
-    [28, 80, 75],
-    [32, 40, 60],
-    [25, 90, 85]
-])
+yield_model_path = os.path.join(BASE, "yield_model.pkl")
+yield_model_data = None
+yield_model      = None   # full 12-feature model
+yield_model_simple = None # simple 3-feature model (temp, rainfall, humidity)
 
-y = np.array([800, 900, 700, 950])
-
-model = LinearRegression()
-model.fit(X, y)
+if os.path.exists(yield_model_path):
+    with open(yield_model_path, "rb") as f:
+        yield_model_data = pickle.load(f)
+    yield_model        = yield_model_data["model"]
+    yield_model_simple = yield_model_data["simple_model"]
+    yield_le_crop      = yield_model_data["le_crop"]
+    yield_le_state     = yield_model_data["le_state"]
+    print(f"✅ yield_model.pkl loaded — R²={yield_model_data['test_r2']}, "
+          f"MAE={yield_model_data['test_mae_kg_acre']} kg/acre")
+else:
+    print("⚠️  yield_model.pkl not found — yield endpoint will return error")
 
 # ==================================================
 # LOAD CSV DATA
@@ -174,15 +178,89 @@ def get_commodity_data(
     })
 
 # ==================================================
-# YIELD PREDICTION (ML)
+# YIELD PREDICTION (Real ML Model)
 # ==================================================
 @app.get("/predict-yield")
-def predict_yield(temperature: float, rainfall: float, humidity: float):
+def predict_yield(
+    temperature: float = Query(..., description="Average temperature in °C"),
+    rainfall:    float = Query(..., description="Total rainfall in mm"),
+    humidity:    float = Query(..., description="Average humidity in %"),
+    crop:        str   = Query(None, description="Crop name (optional, improves accuracy)"),
+    state:       str   = Query(None, description="State name (optional, improves accuracy)"),
+):
+    """Predict crop yield using a RandomForest model trained on real production data."""
 
-    prediction = model.predict([[temperature, rainfall, humidity]])
+    if yield_model_data is None:
+        return JSONResponse(status_code=503, content={
+            "error": "Yield model not loaded. Run train_yield_model.py first."
+        })
+
+    # ── Try full 12-feature model when crop & state are provided ──
+    if crop and state:
+        valid_crops  = set(yield_le_crop.classes_)
+        valid_states = set(yield_le_state.classes_)
+
+        # Normalise inputs
+        matched_crop  = next((c for c in valid_crops  if c.lower() == crop.lower()),  None)
+        matched_state = next((s for s in valid_states if s.lower() == state.lower()), None)
+
+        if matched_crop and matched_state:
+            crop_enc  = int(yield_le_crop.transform([matched_crop])[0])
+            state_enc = int(yield_le_state.transform([matched_state])[0])
+
+            # Derive auxiliary features using typical/neutral values
+            temp_range          = 6.0
+            drought_index       = -1.5
+            rainfall_dev_pct    = 0.0
+            extreme_heat_days   = max(0, round((temperature - 30) * 0.5))
+            extreme_rain_days   = max(0, round((rainfall - 800) / 200))
+            stress_index        = (abs(drought_index) +
+                                   extreme_heat_days * 0.5 +
+                                   extreme_rain_days * 0.3)
+            rain_per_heat_day   = rainfall / (extreme_heat_days + 1)
+
+            features = np.array([[
+                temperature, rainfall, humidity,
+                temp_range, drought_index, rainfall_dev_pct,
+                extreme_heat_days, extreme_rain_days,
+                stress_index, rain_per_heat_day,
+                crop_enc, state_enc
+            ]])
+            prediction = float(yield_model.predict(features)[0])
+
+            return {
+                "predicted_yield_kg_per_acre": round(max(prediction, 0), 2),
+                "model_used": "full_12_feature",
+                "inputs": {
+                    "temperature": temperature,
+                    "rainfall": rainfall,
+                    "humidity": humidity,
+                    "crop": matched_crop,
+                    "state": matched_state,
+                },
+                "model_accuracy": {
+                    "r2_score": yield_model_data["test_r2"],
+                    "mae_kg_per_acre": yield_model_data["test_mae_kg_acre"],
+                }
+            }
+
+    # ── Fallback: simple 3-feature model (temp, rainfall, humidity) ──
+    features_simple = np.array([[temperature, rainfall, humidity]])
+    prediction = float(yield_model_simple.predict(features_simple)[0])
 
     return {
-        "predicted_yield_kg_per_acre": float(prediction[0])
+        "predicted_yield_kg_per_acre": round(max(prediction, 0), 2),
+        "model_used": "simple_3_feature",
+        "inputs": {
+            "temperature": temperature,
+            "rainfall": rainfall,
+            "humidity": humidity,
+        },
+        "note": "For better accuracy, provide 'crop' and 'state' query params.",
+        "model_accuracy": {
+            "r2_score": yield_model_data["test_r2"],
+            "mae_kg_per_acre": yield_model_data["test_mae_kg_acre"],
+        }
     }
 
 # ==================================================

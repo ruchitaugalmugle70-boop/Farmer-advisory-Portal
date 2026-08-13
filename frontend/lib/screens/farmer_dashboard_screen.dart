@@ -266,6 +266,21 @@ class _HomeScreenState extends State<HomeScreen> {
                       icon: Icons.store,
                       title: langProvider.translate('sell_millet')),
                 ),
+
+                /// 📞 HELP & SUPPORT CARD
+                GestureDetector(
+                  onTap: () {
+                    ScaffoldMessenger.of(context).showSnackBar(
+                      const SnackBar(
+                        content: Text("Helpline: 1800-123-456 (Toll Free)"),
+                      ),
+                    );
+                  },
+                  child: const ServiceCard(
+                    icon: Icons.headset_mic,
+                    title: "Help & Support",
+                  ),
+                ),
               ],
             )
           ],

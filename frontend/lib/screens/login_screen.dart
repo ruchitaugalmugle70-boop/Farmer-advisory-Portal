@@ -17,9 +17,24 @@ class _LoginScreenState extends State<LoginScreen> {
   final AuthService _authService = AuthService();
 
   bool isLoading = false;
-
+  bool _obscurePassword=true;
   Future<void> login() async {
     if (!mounted) return;
+
+  
+    if (mobileController.text.isEmpty || passwordController.text.isEmpty) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(
+            Provider.of<LanguageProvider>(
+              context,
+              listen: false,
+            ).translate('error_generic'),
+          ),
+        ),
+      );
+      return; 
+    }
 
     setState(() {
       isLoading = true;
@@ -36,23 +51,27 @@ class _LoginScreenState extends State<LoginScreen> {
       setState(() {
         isLoading = false;
       });
-
       if (result.containsKey("access_token")) {
         Navigator.pushReplacement(
           context,
           MaterialPageRoute(
             builder: (context) => FarmerDashboardScreen(
               farmerData: result["farmer"],
-              token: result["access_token"], // ✅ PASS TOKEN
+              token: result["access_token"], 
             ),
           ),
         );
       } else {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
-              content: Text(result["error"] ??
-                  Provider.of<LanguageProvider>(context, listen: false)
-                      .translate('error_generic'))),
+            content: Text(
+              result["error"] ??
+                  Provider.of<LanguageProvider>(
+                    context,
+                    listen: false,
+                  ).translate('error_generic'),
+            ),
+          ),
         );
       }
     } catch (e) {
@@ -64,8 +83,13 @@ class _LoginScreenState extends State<LoginScreen> {
 
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-            content: Text(Provider.of<LanguageProvider>(context, listen: false)
-                .translate('error_generic'))),
+          content: Text(
+            Provider.of<LanguageProvider>(
+              context,
+              listen: false,
+            ).translate('error_generic'),
+          ),
+        ),
       );
     }
   }
@@ -87,11 +111,7 @@ class _LoginScreenState extends State<LoginScreen> {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const Icon(
-              Icons.agriculture,
-              size: 80,
-              color: Color(0xFF0B5D1E),
-            ),
+            const Icon(Icons.agriculture, size: 80, color: Color(0xFF0B5D1E)),
             const SizedBox(height: 30),
             TextField(
               controller: mobileController,
@@ -104,10 +124,20 @@ class _LoginScreenState extends State<LoginScreen> {
             const SizedBox(height: 20),
             TextField(
               controller: passwordController,
-              obscureText: true,
+              obscureText: _obscurePassword,
               decoration: InputDecoration(
                 labelText: langProvider.translate('password'),
                 border: const OutlineInputBorder(),
+                suffixIcon: IconButton(
+                  icon: Icon(
+                    _obscurePassword ? Icons.visibility_off : Icons.visibility,
+                  ),
+                  onPressed: () {
+                    setState(() {
+                      _obscurePassword = !_obscurePassword;
+                    });
+                  },
+                ),
               ),
             ),
             const SizedBox(height: 30),
@@ -120,6 +150,14 @@ class _LoginScreenState extends State<LoginScreen> {
                       child: Text(langProvider.translate('login')),
                     ),
                   ),
+            const SizedBox(height: 15),
+            TextButton(
+              onPressed: () {},
+              child: const Text(
+                "Forgot Password?",
+                style: TextStyle(color: Color(0xFF0B5D1E)),
+              ),
+            ),
           ],
         ),
       ),

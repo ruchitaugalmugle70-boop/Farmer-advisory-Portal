@@ -10,9 +10,8 @@ class MilletService {
     baseUrl = dotenv.env['API_BASE_URL'] ?? 'http://localhost:5001';
   }
 
-  /// Register millet planting with photo
   Future<Map<String, dynamic>> registerMilletPlanting({
-    required String token,
+    required String token, // ← ADD THIS
     required String milletName,
     required String milletVariety,
     required String expectedHarvestDate,
@@ -22,47 +21,49 @@ class MilletService {
   }) async {
     try {
       final uri = Uri.parse('$baseUrl/api/millet/register-planting');
+
+      print("REGISTER API: $uri");
+
       final request = http.MultipartRequest('POST', uri);
 
-      // Add headers
+      // ← ADD AUTH HEADER
       request.headers['Authorization'] = 'Bearer $token';
 
-      // Add form fields
       request.fields['millet_name'] = milletName;
       request.fields['millet_variety'] = milletVariety;
       request.fields['expected_harvest_date'] = expectedHarvestDate;
       request.fields['plot_area'] = plotArea.toString();
+
       if (state != null && state.isNotEmpty) {
         request.fields['state'] = state;
       }
 
-      // Add photo if provided
       if (plantingPhoto != null) {
-        final photoBytes = await plantingPhoto.readAsBytes();
         request.files.add(
-          http.MultipartFile.fromBytes(
+          await http.MultipartFile.fromPath(
             'planting_photo',
-            photoBytes,
-            filename: plantingPhoto.name,
+            plantingPhoto.path,
           ),
         );
       }
 
-      final response = await request.send().timeout(
-        const Duration(seconds: 15),
-        onTimeout: () => throw Exception('Request timeout'),
-      );
+      print(request.fields);
 
+      final response = await request.send();
       final responseBody = await response.stream.bytesToString();
-      final jsonResponse = json.decode(responseBody);
 
-      if (response.statusCode == 201) {
-        return jsonResponse;
+      print("STATUS: ${response.statusCode}");
+      print(responseBody);
+
+      if (response.statusCode == 200 || response.statusCode == 201) {
+        return json.decode(responseBody);
       } else {
-        throw Exception(jsonResponse['error'] ?? 'Failed to register planting');
+        throw Exception(
+          "Failed to register planting: ${response.statusCode} - $responseBody",
+        );
       }
     } catch (e) {
-      throw Exception('Error registering planting: $e');
+      throw Exception("Error registering planting: $e");
     }
   }
 
